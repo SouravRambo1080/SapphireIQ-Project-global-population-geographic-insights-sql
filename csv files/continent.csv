@@ -1,0 +1,156 @@
+Code,Name,Continent,Population
+AFG,Afghanistan,Asia,22720000
+ARM,Armenia,Asia,3520000
+AZE,Azerbaijan,Asia,7734000
+BHR,Bahrain,Asia,617000
+BGD,Bangladesh,Asia,129155000
+BTN,Bhutan,Asia,2124000
+BRN,Brunei,Asia,328000
+KHM,Cambodia,Asia,11168000
+CHN,China,Asia,1277558000
+CYP,Cyprus,Asia,754700
+TMP,"East Timor",Asia,885000
+GEO,Georgia,Asia,4968000
+HKG,"Hong Kong",Asia,6782000
+IND,India,Asia,1013662000
+IDN,Indonesia,Asia,212107000
+IRN,Iran,Asia,67702000
+IRQ,Iraq,Asia,23115000
+ISR,Israel,Asia,6217000
+JPN,Japan,Asia,126714000
+JOR,Jordan,Asia,5083000
+KAZ,Kazakstan,Asia,16223000
+KWT,Kuwait,Asia,1972000
+KGZ,Kyrgyzstan,Asia,4699000
+LAO,Laos,Asia,5433000
+LBN,Lebanon,Asia,3282000
+MAC,Macao,Asia,473000
+MYS,Malaysia,Asia,22244000
+MDV,Maldives,Asia,286000
+MNG,Mongolia,Asia,2662000
+MMR,Myanmar,Asia,45611000
+NPL,Nepal,Asia,23930000
+PRK,"North Korea",Asia,24039000
+OMN,Oman,Asia,2542000
+PAK,Pakistan,Asia,156483000
+PSE,Palestine,Asia,3101000
+PHL,Philippines,Asia,75967000
+QAT,Qatar,Asia,599000
+SAU,"Saudi Arabia",Asia,21607000
+SGP,Singapore,Asia,3567000
+KOR,"South Korea",Asia,46844000
+LKA,"Sri Lanka",Asia,18827000
+SYR,Syria,Asia,16125000
+TWN,Taiwan,Asia,22256000
+TJK,Tajikistan,Asia,6188000
+THA,Thailand,Asia,61399000
+TUR,Turkey,Asia,66591000
+TKM,Turkmenistan,Asia,4459000
+ARE,"United Arab Emirates",Asia,2441000
+UZB,Uzbekistan,Asia,24318000
+VNM,Vietnam,Asia,79832000
+YEM,Yemen,Asia,18112000
+ALB,Albania,Europe,3401200
+AND,Andorra,Europe,78000
+AUT,Austria,Europe,8091800
+BLR,Belarus,Europe,10236000
+BEL,Belgium,Europe,10239000
+BIH,"Bosnia and Herzegovina",Europe,3972000
+BGR,Bulgaria,Europe,8190900
+HRV,Croatia,Europe,4473000
+CZE,"Czech Republic",Europe,10278100
+DNK,Denmark,Europe,5330000
+EST,Estonia,Europe,1439200
+FRO,"Faroe Islands",Europe,43000
+FIN,Finland,Europe,5171300
+FRA,France,Europe,59225700
+DEU,Germany,Europe,82164700
+GIB,Gibraltar,Europe,25000
+GRC,Greece,Europe,10545700
+VAT,"Holy See (Vatican City State)",Europe,1000
+HUN,Hungary,Europe,10043200
+ISL,Iceland,Europe,279000
+IRL,Ireland,Europe,3775100
+ITA,Italy,Europe,57680000
+LVA,Latvia,Europe,2424200
+LIE,Liechtenstein,Europe,32300
+LTU,Lithuania,Europe,3698500
+LUX,Luxembourg,Europe,435700
+MKD,Macedonia,Europe,2024000
+MLT,Malta,Europe,380200
+MDA,Moldova,Europe,4380000
+MCO,Monaco,Europe,34000
+NLD,Netherlands,Europe,15864000
+NOR,Norway,Europe,4478500
+POL,Poland,Europe,38653600
+PRT,Portugal,Europe,9997600
+ROM,Romania,Europe,22455500
+RUS,"Russian Federation",Europe,146934000
+SMR,"San Marino",Europe,27000
+SVK,Slovakia,Europe,5398700
+SVN,Slovenia,Europe,1987800
+ESP,Spain,Europe,39441700
+SJM,"Svalbard and Jan Mayen",Europe,3200
+SWE,Sweden,Europe,8861400
+CHE,Switzerland,Europe,7160400
+UKR,Ukraine,Europe,50456000
+GBR,"United Kingdom",Europe,59623400
+YUG,Yugoslavia,Europe,10640000
+DZA,Algeria,Africa,31471000
+AGO,Angola,Africa,12878000
+BEN,Benin,Africa,6097000
+BWA,Botswana,Africa,1622000
+IOT,"British Indian Ocean Territory",Africa,0
+BFA,"Burkina Faso",Africa,11937000
+BDI,Burundi,Africa,6695000
+CMR,Cameroon,Africa,15085000
+CPV,"Cape Verde",Africa,428000
+CAF,"Central African Republic",Africa,3615000
+TCD,Chad,Africa,7651000
+COM,Comoros,Africa,578000
+COG,Congo,Africa,2943000
+COD,"Congo, The Democratic Republic of the",Africa,51654000
+CIV,"Côte d’Ivoire",Africa,14786000
+DJI,Djibouti,Africa,638000
+EGY,Egypt,Africa,68470000
+GNQ,"Equatorial Guinea",Africa,453000
+ERI,Eritrea,Africa,3850000
+ETH,Ethiopia,Africa,62565000
+GAB,Gabon,Africa,1226000
+GMB,Gambia,Africa,1305000
+GHA,Ghana,Africa,20212000
+GIN,Guinea,Africa,7430000
+GNB,Guinea-Bissau,Africa,1213000
+KEN,Kenya,Africa,30080000
+LSO,Lesotho,Africa,2153000
+LBR,Liberia,Africa,3154000
+LBY,"Libyan Arab Jamahiriya",Africa,5605000
+MDG,Madagascar,Africa,15942000
+MWI,Malawi,Africa,10925000
+MLI,Mali,Africa,11234000
+MRT,Mauritania,Africa,2670000
+MUS,Mauritius,Africa,1158000
+MYT,Mayotte,Africa,149000
+MAR,Morocco,Africa,28351000
+MOZ,Mozambique,Africa,19680000
+NAM,Namibia,Africa,1726000
+NER,Niger,Africa,10730000
+NGA,Nigeria,Africa,111506000
+REU,Réunion,Africa,699000
+RWA,Rwanda,Africa,7733000
+SHN,"Saint Helena",Africa,6000
+STP,"Sao Tome and Principe",Africa,147000
+SEN,Senegal,Africa,9481000
+SYC,Seychelles,Africa,77000
+SLE,"Sierra Leone",Africa,4854000
+SOM,Somalia,Africa,10097000
+ZAF,"South Africa",Africa,40377000
+SDN,Sudan,Africa,29490000
+SWZ,Swaziland,Africa,1008000
+TZA,Tanzania,Africa,33517000
+TGO,Togo,Africa,4629000
+TUN,Tunisia,Africa,9586000
+UGA,Uganda,Africa,21778000
+ESH,"Western Sahara",Africa,293000
+ZMB,Zambia,Africa,9169000
+ZWE,Zimbabwe,Africa,11669000

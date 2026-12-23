@@ -1,0 +1,52 @@
+Code,Name,Region,Population,LifeExpectancy,GNP
+CHN,China,"Eastern Asia",1277558000,71.4,982268.00
+IND,India,"Southern and Central Asia",1013662000,62.5,447114.00
+IDN,Indonesia,"Southeast Asia",212107000,68.0,84982.00
+PAK,Pakistan,"Southern and Central Asia",156483000,61.1,61289.00
+BGD,Bangladesh,"Southern and Central Asia",129155000,60.2,32852.00
+JPN,Japan,"Eastern Asia",126714000,80.7,3787042.00
+VNM,Vietnam,"Southeast Asia",79832000,69.3,21929.00
+PHL,Philippines,"Southeast Asia",75967000,67.5,65107.00
+IRN,Iran,"Southern and Central Asia",67702000,69.7,195746.00
+TUR,Turkey,"Middle East",66591000,71.0,210721.00
+THA,Thailand,"Southeast Asia",61399000,68.6,116416.00
+KOR,"South Korea","Eastern Asia",46844000,74.4,320749.00
+MMR,Myanmar,"Southeast Asia",45611000,54.9,180375.00
+UZB,Uzbekistan,"Southern and Central Asia",24318000,63.7,14194.00
+PRK,"North Korea","Eastern Asia",24039000,70.7,5332.00
+NPL,Nepal,"Southern and Central Asia",23930000,57.8,4768.00
+IRQ,Iraq,"Middle East",23115000,66.5,11500.00
+AFG,Afghanistan,"Southern and Central Asia",22720000,45.9,5976.00
+TWN,Taiwan,"Eastern Asia",22256000,76.4,256254.00
+MYS,Malaysia,"Southeast Asia",22244000,70.8,69213.00
+SAU,"Saudi Arabia","Middle East",21607000,67.8,137635.00
+LKA,"Sri Lanka","Southern and Central Asia",18827000,71.8,15706.00
+YEM,Yemen,"Middle East",18112000,59.8,6041.00
+KAZ,Kazakstan,"Southern and Central Asia",16223000,63.2,24375.00
+SYR,Syria,"Middle East",16125000,68.5,65984.00
+KHM,Cambodia,"Southeast Asia",11168000,56.5,5121.00
+AZE,Azerbaijan,"Middle East",7734000,62.9,4127.00
+HKG,"Hong Kong","Eastern Asia",6782000,79.5,166448.00
+ISR,Israel,"Middle East",6217000,78.6,97477.00
+TJK,Tajikistan,"Southern and Central Asia",6188000,64.1,1990.00
+LAO,Laos,"Southeast Asia",5433000,53.1,1292.00
+JOR,Jordan,"Middle East",5083000,77.4,7526.00
+GEO,Georgia,"Middle East",4968000,64.5,6064.00
+KGZ,Kyrgyzstan,"Southern and Central Asia",4699000,63.4,1626.00
+TKM,Turkmenistan,"Southern and Central Asia",4459000,60.9,4397.00
+SGP,Singapore,"Southeast Asia",3567000,80.1,86503.00
+ARM,Armenia,"Middle East",3520000,66.4,1813.00
+LBN,Lebanon,"Middle East",3282000,71.3,17121.00
+PSE,Palestine,"Middle East",3101000,71.4,4173.00
+MNG,Mongolia,"Eastern Asia",2662000,67.3,1043.00
+OMN,Oman,"Middle East",2542000,71.8,16904.00
+ARE,"United Arab Emirates","Middle East",2441000,74.1,37966.00
+BTN,Bhutan,"Southern and Central Asia",2124000,52.4,372.00
+KWT,Kuwait,"Middle East",1972000,76.1,27037.00
+TMP,"East Timor","Southeast Asia",885000,46.0,0.00
+CYP,Cyprus,"Middle East",754700,76.7,9333.00
+BHR,Bahrain,"Middle East",617000,73.0,6366.00
+QAT,Qatar,"Middle East",599000,72.4,9472.00
+MAC,Macao,"Eastern Asia",473000,81.6,5749.00
+BRN,Brunei,"Southeast Asia",328000,73.6,11705.00
+MDV,Maldives,"Southern and Central Asia",286000,62.2,199.00

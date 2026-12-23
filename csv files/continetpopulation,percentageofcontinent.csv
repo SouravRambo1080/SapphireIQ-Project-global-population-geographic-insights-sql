@@ -1,0 +1,240 @@
+Continent,Country_Name,Population,Continent_Population,Pct_Of_Continent
+Asia,China,1277558000,3705025700,34.48
+Asia,India,1013662000,3705025700,27.36
+Asia,Indonesia,212107000,3705025700,5.72
+Asia,Pakistan,156483000,3705025700,4.22
+Asia,Bangladesh,129155000,3705025700,3.49
+Asia,Japan,126714000,3705025700,3.42
+Asia,Vietnam,79832000,3705025700,2.15
+Asia,Philippines,75967000,3705025700,2.05
+Asia,Iran,67702000,3705025700,1.83
+Asia,Turkey,66591000,3705025700,1.80
+Asia,Thailand,61399000,3705025700,1.66
+Asia,"South Korea",46844000,3705025700,1.26
+Asia,Myanmar,45611000,3705025700,1.23
+Asia,Uzbekistan,24318000,3705025700,0.66
+Asia,Nepal,23930000,3705025700,0.65
+Asia,"North Korea",24039000,3705025700,0.65
+Asia,Iraq,23115000,3705025700,0.62
+Asia,Afghanistan,22720000,3705025700,0.61
+Asia,Malaysia,22244000,3705025700,0.60
+Asia,Taiwan,22256000,3705025700,0.60
+Asia,"Saudi Arabia",21607000,3705025700,0.58
+Asia,"Sri Lanka",18827000,3705025700,0.51
+Asia,Yemen,18112000,3705025700,0.49
+Asia,Kazakstan,16223000,3705025700,0.44
+Asia,Syria,16125000,3705025700,0.44
+Asia,Cambodia,11168000,3705025700,0.30
+Asia,Azerbaijan,7734000,3705025700,0.21
+Asia,"Hong Kong",6782000,3705025700,0.18
+Asia,Israel,6217000,3705025700,0.17
+Asia,Tajikistan,6188000,3705025700,0.17
+Asia,Laos,5433000,3705025700,0.15
+Asia,Jordan,5083000,3705025700,0.14
+Asia,Georgia,4968000,3705025700,0.13
+Asia,Kyrgyzstan,4699000,3705025700,0.13
+Asia,Turkmenistan,4459000,3705025700,0.12
+Asia,Armenia,3520000,3705025700,0.10
+Asia,Singapore,3567000,3705025700,0.10
+Asia,Lebanon,3282000,3705025700,0.09
+Asia,Palestine,3101000,3705025700,0.08
+Asia,"United Arab Emirates",2441000,3705025700,0.07
+Asia,Mongolia,2662000,3705025700,0.07
+Asia,Oman,2542000,3705025700,0.07
+Asia,Bhutan,2124000,3705025700,0.06
+Asia,Kuwait,1972000,3705025700,0.05
+Asia,Bahrain,617000,3705025700,0.02
+Asia,Cyprus,754700,3705025700,0.02
+Asia,Qatar,599000,3705025700,0.02
+Asia,"East Timor",885000,3705025700,0.02
+Asia,Brunei,328000,3705025700,0.01
+Asia,Macao,473000,3705025700,0.01
+Asia,Maldives,286000,3705025700,0.01
+Europe,"Russian Federation",146934000,730074600,20.13
+Europe,Germany,82164700,730074600,11.25
+Europe,"United Kingdom",59623400,730074600,8.17
+Europe,France,59225700,730074600,8.11
+Europe,Italy,57680000,730074600,7.90
+Europe,Ukraine,50456000,730074600,6.91
+Europe,Spain,39441700,730074600,5.40
+Europe,Poland,38653600,730074600,5.29
+Europe,Romania,22455500,730074600,3.08
+Europe,Netherlands,15864000,730074600,2.17
+Europe,Yugoslavia,10640000,730074600,1.46
+Europe,Greece,10545700,730074600,1.44
+Europe,"Czech Republic",10278100,730074600,1.41
+Europe,Belgium,10239000,730074600,1.40
+Europe,Belarus,10236000,730074600,1.40
+Europe,Hungary,10043200,730074600,1.38
+Europe,Portugal,9997600,730074600,1.37
+Europe,Sweden,8861400,730074600,1.21
+Europe,Bulgaria,8190900,730074600,1.12
+Europe,Austria,8091800,730074600,1.11
+Europe,Switzerland,7160400,730074600,0.98
+Europe,Slovakia,5398700,730074600,0.74
+Europe,Denmark,5330000,730074600,0.73
+Europe,Finland,5171300,730074600,0.71
+Europe,Croatia,4473000,730074600,0.61
+Europe,Norway,4478500,730074600,0.61
+Europe,Moldova,4380000,730074600,0.60
+Europe,"Bosnia and Herzegovina",3972000,730074600,0.54
+Europe,Ireland,3775100,730074600,0.52
+Europe,Lithuania,3698500,730074600,0.51
+Europe,Albania,3401200,730074600,0.47
+Europe,Latvia,2424200,730074600,0.33
+Europe,Macedonia,2024000,730074600,0.28
+Europe,Slovenia,1987800,730074600,0.27
+Europe,Estonia,1439200,730074600,0.20
+Europe,Luxembourg,435700,730074600,0.06
+Europe,Malta,380200,730074600,0.05
+Europe,Iceland,279000,730074600,0.04
+Europe,Andorra,78000,730074600,0.01
+Europe,"Faroe Islands",43000,730074600,0.01
+Europe,Gibraltar,25000,730074600,0.00
+Europe,Liechtenstein,32300,730074600,0.00
+Europe,Monaco,34000,730074600,0.00
+Europe,"Svalbard and Jan Mayen",3200,730074600,0.00
+Europe,"San Marino",27000,730074600,0.00
+Europe,"Holy See (Vatican City State)",1000,730074600,0.00
+"North America","United States",278357000,482993000,57.63
+"North America",Mexico,98881000,482993000,20.47
+"North America",Canada,31147000,482993000,6.45
+"North America",Guatemala,11385000,482993000,2.36
+"North America",Cuba,11201000,482993000,2.32
+"North America","Dominican Republic",8495000,482993000,1.76
+"North America",Haiti,8222000,482993000,1.70
+"North America",Honduras,6485000,482993000,1.34
+"North America","El Salvador",6276000,482993000,1.30
+"North America",Nicaragua,5074000,482993000,1.05
+"North America","Costa Rica",4023000,482993000,0.83
+"North America","Puerto Rico",3869000,482993000,0.80
+"North America",Panama,2856000,482993000,0.59
+"North America",Jamaica,2583000,482993000,0.53
+"North America","Trinidad and Tobago",1295000,482993000,0.27
+"North America",Guadeloupe,456000,482993000,0.09
+"North America",Martinique,395000,482993000,0.08
+"North America",Bahamas,307000,482993000,0.06
+"North America",Barbados,270000,482993000,0.06
+"North America",Belize,241000,482993000,0.05
+"North America","Netherlands Antilles",217000,482993000,0.04
+"North America","Saint Lucia",154000,482993000,0.03
+"North America",Aruba,103000,482993000,0.02
+"North America",Grenada,94000,482993000,0.02
+"North America","Saint Vincent and the Grenadines",114000,482993000,0.02
+"North America","Virgin Islands, U.S.",93000,482993000,0.02
+"North America","Antigua and Barbuda",68000,482993000,0.01
+"North America",Bermuda,65000,482993000,0.01
+"North America","Cayman Islands",38000,482993000,0.01
+"North America",Dominica,71000,482993000,0.01
+"North America",Greenland,56000,482993000,0.01
+"North America","Saint Kitts and Nevis",38000,482993000,0.01
+"North America",Anguilla,8000,482993000,0.00
+"North America",Montserrat,11000,482993000,0.00
+"North America","Saint Pierre and Miquelon",7000,482993000,0.00
+"North America","Turks and Caicos Islands",17000,482993000,0.00
+"North America","Virgin Islands, British",21000,482993000,0.00
+Africa,Nigeria,111506000,784475000,14.21
+Africa,Egypt,68470000,784475000,8.73
+Africa,Ethiopia,62565000,784475000,7.98
+Africa,"Congo, The Democratic Republic of the",51654000,784475000,6.58
+Africa,"South Africa",40377000,784475000,5.15
+Africa,Tanzania,33517000,784475000,4.27
+Africa,Algeria,31471000,784475000,4.01
+Africa,Kenya,30080000,784475000,3.83
+Africa,Sudan,29490000,784475000,3.76
+Africa,Morocco,28351000,784475000,3.61
+Africa,Uganda,21778000,784475000,2.78
+Africa,Ghana,20212000,784475000,2.58
+Africa,Mozambique,19680000,784475000,2.51
+Africa,Madagascar,15942000,784475000,2.03
+Africa,Cameroon,15085000,784475000,1.92
+Africa,"Côte d’Ivoire",14786000,784475000,1.88
+Africa,Angola,12878000,784475000,1.64
+Africa,"Burkina Faso",11937000,784475000,1.52
+Africa,Zimbabwe,11669000,784475000,1.49
+Africa,Mali,11234000,784475000,1.43
+Africa,Malawi,10925000,784475000,1.39
+Africa,Niger,10730000,784475000,1.37
+Africa,Somalia,10097000,784475000,1.29
+Africa,Tunisia,9586000,784475000,1.22
+Africa,Senegal,9481000,784475000,1.21
+Africa,Zambia,9169000,784475000,1.17
+Africa,Rwanda,7733000,784475000,0.99
+Africa,Chad,7651000,784475000,0.98
+Africa,Guinea,7430000,784475000,0.95
+Africa,Burundi,6695000,784475000,0.85
+Africa,Benin,6097000,784475000,0.78
+Africa,"Libyan Arab Jamahiriya",5605000,784475000,0.71
+Africa,"Sierra Leone",4854000,784475000,0.62
+Africa,Togo,4629000,784475000,0.59
+Africa,Eritrea,3850000,784475000,0.49
+Africa,"Central African Republic",3615000,784475000,0.46
+Africa,Liberia,3154000,784475000,0.40
+Africa,Congo,2943000,784475000,0.38
+Africa,Mauritania,2670000,784475000,0.34
+Africa,Lesotho,2153000,784475000,0.27
+Africa,Namibia,1726000,784475000,0.22
+Africa,Botswana,1622000,784475000,0.21
+Africa,Gambia,1305000,784475000,0.17
+Africa,Gabon,1226000,784475000,0.16
+Africa,Guinea-Bissau,1213000,784475000,0.15
+Africa,Mauritius,1158000,784475000,0.15
+Africa,Swaziland,1008000,784475000,0.13
+Africa,Réunion,699000,784475000,0.09
+Africa,Djibouti,638000,784475000,0.08
+Africa,Comoros,578000,784475000,0.07
+Africa,"Equatorial Guinea",453000,784475000,0.06
+Africa,"Cape Verde",428000,784475000,0.05
+Africa,"Western Sahara",293000,784475000,0.04
+Africa,Mayotte,149000,784475000,0.02
+Africa,"Sao Tome and Principe",147000,784475000,0.02
+Africa,Seychelles,77000,784475000,0.01
+Africa,"British Indian Ocean Territory",0,784475000,0.00
+Africa,"Saint Helena",6000,784475000,0.00
+Oceania,Australia,18886000,30401150,62.12
+Oceania,"Papua New Guinea",4807000,30401150,15.81
+Oceania,"New Zealand",3862000,30401150,12.70
+Oceania,"Fiji Islands",817000,30401150,2.69
+Oceania,"Solomon Islands",444000,30401150,1.46
+Oceania,"French Polynesia",235000,30401150,0.77
+Oceania,"New Caledonia",214000,30401150,0.70
+Oceania,Vanuatu,190000,30401150,0.62
+Oceania,Samoa,180000,30401150,0.59
+Oceania,Guam,168000,30401150,0.55
+Oceania,"Micronesia, Federated States of",119000,30401150,0.39
+Oceania,Tonga,99000,30401150,0.33
+Oceania,Kiribati,83000,30401150,0.27
+Oceania,"Northern Mariana Islands",78000,30401150,0.26
+Oceania,"American Samoa",68000,30401150,0.22
+Oceania,"Marshall Islands",64000,30401150,0.21
+Oceania,"Cook Islands",20000,30401150,0.07
+Oceania,Palau,19000,30401150,0.06
+Oceania,"Wallis and Futuna",15000,30401150,0.05
+Oceania,Nauru,12000,30401150,0.04
+Oceania,Tuvalu,12000,30401150,0.04
+Oceania,"Christmas Island",2500,30401150,0.01
+Oceania,"Norfolk Island",2000,30401150,0.01
+Oceania,Niue,2000,30401150,0.01
+Oceania,Tokelau,2000,30401150,0.01
+Oceania,"Cocos (Keeling) Islands",600,30401150,0.00
+Oceania,Pitcairn,50,30401150,0.00
+Oceania,"United States Minor Outlying Islands",0,30401150,0.00
+Antarctica,Antarctica,0,0,NULL
+Antarctica,"French Southern territories",0,0,NULL
+Antarctica,"Bouvet Island",0,0,NULL
+Antarctica,"Heard Island and McDonald Islands",0,0,NULL
+Antarctica,"South Georgia and the South Sandwich Islands",0,0,NULL
+"South America",Brazil,170115000,345780000,49.20
+"South America",Colombia,42321000,345780000,12.24
+"South America",Argentina,37032000,345780000,10.71
+"South America",Peru,25662000,345780000,7.42
+"South America",Venezuela,24170000,345780000,6.99
+"South America",Chile,15211000,345780000,4.40
+"South America",Ecuador,12646000,345780000,3.66
+"South America",Bolivia,8329000,345780000,2.41
+"South America",Paraguay,5496000,345780000,1.59
+"South America",Uruguay,3337000,345780000,0.97
+"South America",Guyana,861000,345780000,0.25
+"South America",Suriname,417000,345780000,0.12
+"South America","French Guiana",181000,345780000,0.05
+"South America","Falkland Islands",2000,345780000,0.00

@@ -1,0 +1,1001 @@
+ID,City_Name,Country_Name,Population
+3,Herat,Afghanistan,186800
+1,Kabul,Afghanistan,1780000
+4,Mazar-e-Sharif,Afghanistan,127800
+2,Qandahar,Afghanistan,237500
+34,Tirana,Albania,270000
+35,Alger,Algeria,2168000
+38,Annaba,Algeria,222518
+39,Batna,Algeria,183377
+49,Béchar,Algeria,107311
+45,Béjaïa,Algeria,117162
+43,Biskra,Algeria,128281
+44,"Blida (el-Boulaida)",Algeria,127284
+37,Constantine,Algeria,443727
+51,"Ech-Chleff (el-Asnam)",Algeria,96794
+52,Ghardaïa,Algeria,89415
+46,Mostaganem,Algeria,115212
+36,Oran,Algeria,609823
+40,Sétif,Algeria,179055
+41,"Sidi Bel Abbès",Algeria,153106
+42,Skikda,Algeria,128747
+47,Tébessa,Algeria,112007
+50,Tiaret,Algeria,100118
+48,"Tlemcen (Tilimsen)",Algeria,110242
+54,Fagatogo,"American Samoa",2323
+53,Tafuna,"American Samoa",5200
+55,"Andorra la Vella",Andorra,21189
+59,Benguela,Angola,128300
+57,Huambo,Angola,163100
+58,Lobito,Angola,130000
+56,Luanda,Angola,2022000
+60,Namibe,Angola,118200
+61,"South Hill",Anguilla,961
+62,"The Valley",Anguilla,595
+63,"Saint John´s","Antigua and Barbuda",24000
+75,"Almirante Brown",Argentina,538918
+85,Avellaneda,Argentina,353046
+96,"Bahía Blanca",Argentina,239810
+93,Berazategui,Argentina,276916
+69,"Buenos Aires",Argentina,2982146
+115,"Comodoro Rivadavia",Argentina,124104
+120,Concordia,Argentina,116485
+71,Córdoba,Argentina,1157507
+94,Corrientes,Argentina,258103
+119,Escobar,Argentina,116675
+97,"Esteban Echeverría",Argentina,235760
+123,Ezeiza,Argentina,99578
+88,"Florencio Varela",Argentina,315432
+110,Formosa,Argentina,147636
+81,"General San Martín",Argentina,422542
+101,"Godoy Cruz",Argentina,206998
+103,Guaymallén,Argentina,200595
+106,Hurlingham,Argentina,170028
+108,Ituzaingó,Argentina,158197
+99,"José C. Paz",Argentina,221754
+70,"La Matanza",Argentina,1266461
+76,"La Plata",Argentina,521936
+112,"La Rioja",Argentina,138117
+79,Lanús,Argentina,469735
+111,"Las Heras",Argentina,145823
+73,"Lomas de Zamora",Argentina,622013
+91,"Malvinas Argentinas",Argentina,290335
+77,"Mar del Plata",Argentina,512880
+116,Mendoza,Argentina,123027
+80,Merlo,Argentina,463846
+83,Moreno,Argentina,356993
+87,Morón,Argentina,349246
+107,Neuquén,Argentina,167296
+100,Paraná,Argentina,207041
+121,Pilar,Argentina,113428
+102,Posadas,Argentina,201273
+74,Quilmes,Argentina,559249
+98,Resistencia,Argentina,229212
+114,"Río Cuarto",Argentina,134355
+72,Rosario,Argentina,907718
+82,Salta,Argentina,367550
+109,"San Fernando",Argentina,153036
+113,"San Fernando del Valle de Cata",Argentina,134935
+89,"San Isidro",Argentina,306341
+118,"San Juan",Argentina,119152
+122,"San Luis",Argentina,110136
+95,"San Miguel",Argentina,248700
+78,"San Miguel de Tucumán",Argentina,470809
+117,"San Nicolás de los Arroyos",Argentina,119302
+124,"San Rafael",Argentina,94651
+105,"San Salvador de Jujuy",Argentina,178748
+84,"Santa Fé",Argentina,353063
+104,"Santiago del Estero",Argentina,189947
+125,Tandil,Argentina,91101
+90,Tigre,Argentina,296226
+86,"Tres de Febrero",Argentina,352311
+92,"Vicente López",Argentina,288341
+127,Gjumri,Armenia,211700
+128,Vanadzor,Armenia,172700
+126,Yerevan,Armenia,1248700
+129,Oranjestad,Aruba,29034
+134,Adelaide,Australia,978100
+132,Brisbane,Australia,1291117
+143,Cairns,Australia,92273
+135,Canberra,Australia,322723
+138,"Central Coast",Australia,227657
+141,Geelong,Australia,125382
+136,"Gold Coast",Australia,311932
+140,Hobart,Australia,126118
+131,Melbourne,Australia,2865329
+137,Newcastle,Australia,270324
+133,Perth,Australia,1096829
+130,Sydney,Australia,3276207
+142,Townsville,Australia,109914
+139,Wollongong,Australia,219761
+1524,Graz,Austria,240967
+1527,Innsbruck,Austria,111752
+1528,Klagenfurt,Austria,91141
+1525,Linz,Austria,188022
+1526,Salzburg,Austria,144247
+1523,Wien,Austria,1608144
+144,Bakı,Azerbaijan,1787800
+145,Gəncə,Azerbaijan,299300
+147,Mingəçevir,Azerbaijan,93900
+146,Sumqayıt,Azerbaijan,283000
+148,Nassau,Bahamas,172000
+149,al-Manama,Bahrain,148000
+157,Barisal,Bangladesh,170232
+163,Bogra,Bangladesh,120170
+165,Brahmanbaria,Bangladesh,109032
+151,Chittagong,Bangladesh,1392860
+160,Comilla,Bangladesh,135313
+150,Dhaka,Bangladesh,3612850
+162,Dinajpur,Bangladesh,127815
+173,Gazipur,Bangladesh,96717
+167,Jamalpur,Bangladesh,103556
+159,Jessore,Bangladesh,139710
+152,Khulna,Bangladesh,663340
+156,Mymensingh,Bangladesh,188713
+169,Naogaon,Bangladesh,101266
+154,Narayanganj,Bangladesh,202134
+171,Narsinghdi,Bangladesh,98342
+161,Nawabganj,Bangladesh,130577
+168,Pabna,Bangladesh,103277
+153,Rajshahi,Bangladesh,294056
+155,Rangpur,Bangladesh,191398
+172,Saidpur,Bangladesh,96777
+170,Sirajganj,Bangladesh,99669
+164,Sylhet,Bangladesh,117396
+166,Tangail,Bangladesh,106004
+158,Tungi,Bangladesh,168702
+174,Bridgetown,Barbados,6070
+3527,Baranovitši,Belarus,167000
+3526,Bobruisk,Belarus,221000
+3528,Borisov,Belarus,151000
+3525,Brest,Belarus,286000
+3521,Gomel,Belarus,475000
+3524,Grodno,Belarus,302000
+3533,Lida,Belarus,101000
+3520,Minsk,Belarus,1674000
+3522,Mogiljov,Belarus,356000
+3535,Molodetšno,Belarus,97000
+3531,Mozyr,Belarus,110000
+3532,Novopolotsk,Belarus,106000
+3530,Orša,Belarus,124000
+3529,Pinsk,Belarus,130000
+3534,Soligorsk,Belarus,101000
+3523,Vitebsk,Belarus,340000
+175,Antwerpen,Belgium,446525
+180,Brugge,Belgium,116246
+179,"Bruxelles [Brussel]",Belgium,133859
+177,Charleroi,Belgium,200827
+176,Gent,Belgium,224180
+178,Liège,Belgium,185639
+183,Mons,Belgium,90935
+182,Namur,Belgium,105419
+181,Schaerbeek,Belgium,105692
+184,"Belize City",Belize,55810
+185,Belmopan,Belize,7105
+186,Cotonou,Benin,536827
+188,Djougou,Benin,134099
+189,Parakou,Benin,103577
+187,Porto-Novo,Benin,194000
+191,Hamilton,Bermuda,1200
+190,"Saint George",Bermuda,1800
+192,Thimphu,Bhutan,22000
+196,Cochabamba,Bolivia,482800
+195,"El Alto",Bolivia,534466
+194,"La Paz",Bolivia,758141
+197,Oruro,Bolivia,223553
+199,Potosí,Bolivia,140642
+193,"Santa Cruz de la Sierra",Bolivia,935361
+198,Sucre,Bolivia,178426
+200,Tarija,Bolivia,125255
+202,"Banja Luka","Bosnia and Herzegovina",143079
+201,Sarajevo,"Bosnia and Herzegovina",360000
+203,Zenica,"Bosnia and Herzegovina",96027
+205,Francistown,Botswana,101805
+204,Gaborone,Botswana,213017
+395,Abaetetuba,Brazil,111258
+455,"Águas Lindas de Goiás",Brazil,89200
+369,Alagoinhas,Brazil,126820
+327,Alvorada,Brazil,175574
+326,Americana,Brazil,177409
+248,Ananindeua,Brazil,400940
+273,Anápolis,Brazil,282197
+431,"Angra dos Reis",Brazil,96864
+258,"Aparecida de Goiânia",Brazil,324662
+409,Apucarana,Brazil,105114
+242,Aracaju,Brazil,445555
+333,Araçatuba,Brazil,169303
+390,Araguaína,Brazil,114948
+425,Araguari,Brazil,98399
+324,Arapiraca,Brazil,178988
+328,Araraquara,Brazil,174381
+418,Araras,Brazil,101046
+420,Atibaia,Brazil,100356
+441,Bacabal,Brazil,93121
+382,Bagé,Brazil,120793
+394,Barbacena,Brazil,113079
+452,"Barra do Piraí",Brazil,89388
+334,"Barra Mansa",Brazil,168953
+367,Barreiras,Brazil,127801
+410,Barretos,Brazil,104156
+305,Barueri,Brazil,208426
+263,Bauru,Brazil,313670
+216,Belém,Brazil,1186926
+246,"Belford Roxo",Brazil,425194
+209,"Belo Horizonte",Brazil,2139125
+453,"Bento Gonçalves",Brazil,89254
+266,Betim,Brazil,302108
+438,Birigui,Brazil,94685
+287,Blumenau,Brazil,244379
+338,"Boa Vista",Brazil,167185
+405,Botucatu,Brazil,107663
+388,"Bragança Paulista",Brazil,116929
+211,Brasília,Brazil,1969868
+350,"Cabo de Santo Agostinho",Brazil,149964
+384,"Cabo Frio",Brazil,119503
+412,Cachoeirinha,Brazil,103240
+347,"Cachoeiro de Itapemirim",Brazil,155024
+351,Camaçari,Brazil,149146
+387,Camaragibe,Brazil,118968
+442,Cametá,Brazil,92779
+253,"Campina Grande",Brazil,352497
+219,Campinas,Brazil,950043
+229,"Campo Grande",Brazil,649593
+447,"Campo Largo",Brazil,91203
+249,"Campos dos Goytacazes",Brazil,398418
+268,Canoas,Brazil,294125
+251,Carapicuíba,Brazil,357552
+260,Cariacica,Brazil,319033
+288,Caruaru,Brazil,244247
+294,Cascavel,Brazil,237510
+368,Castanhal,Brazil,127634
+403,Catanduva,Brazil,107761
+292,Caucaia,Brazil,238738
+360,Caxias,Brazil,133980
+255,"Caxias do Sul",Brazil,349581
+354,Chapecó,Brazil,144158
+413,Codó,Brazil,103153
+406,Colatina,Brazil,107354
+325,Colombo,Brazil,177764
+429,"Conselheiro Lafaiete",Brazil,97507
+233,Contagem,Brazil,520801
+437,"Coronel Fabriciano",Brazil,95933
+450,Corumbá,Brazil,90111
+355,Cotia,Brazil,140042
+423,Crato,Brazil,98965
+337,Criciúma,Brazil,167661
+415,Cubatão,Brazil,102372
+240,Cuiabá,Brazil,453813
+212,Curitiba,Brazil,1584232
+257,Diadema,Brazil,335078
+319,Divinópolis,Brazil,185047
+340,Dourados,Brazil,164716
+224,"Duque de Caxias",Brazil,746758
+301,Embu,Brazil,222223
+432,Eunápolis,Brazil,96610
+236,"Feira de Santana",Brazil,479992
+357,"Ferraz de Vasconcelos",Brazil,139283
+274,Florianópolis,Brazil,281928
+210,Fortaleza,Brazil,2097757
+280,"Foz do Iguaçu",Brazil,259425
+269,Franca,Brazil,290139
+381,"Francisco Morato",Brazil,121197
+398,"Franco da Rocha",Brazil,108964
+391,Garanhuns,Brazil,114603
+218,Goiânia,Brazil,1056330
+297,"Governador Valadares",Brazil,231724
+300,Gravataí,Brazil,223011
+443,Guaíba,Brazil,92224
+344,Guarapuava,Brazil,160510
+411,Guaratinguetá,Brazil,103433
+295,Guarujá,Brazil,237206
+217,Guarulhos,Brazil,1095874
+359,Hortolândia,Brazil,135755
+373,Ibirité,Brazil,125982
+282,Ilhéus,Brazil,254970
+299,Imperatriz,Brazil,224564
+358,Indaiatuba,Brazil,135968
+307,Ipatinga,Brazil,206338
+416,Itabira,Brazil,102217
+329,Itaboraí,Brazil,173977
+322,Itabuna,Brazil,182148
+417,Itaituba,Brazil,101320
+353,Itajaí,Brazil,145197
+370,"Itapecerica da Serra",Brazil,126672
+385,Itapetininga,Brazil,119391
+349,Itapevi,Brazil,150664
+276,Itaquaquecetuba,Brazil,270874
+362,Itu,Brazil,132736
+449,Ituiutaba,Brazil,90507
+232,"Jaboatão dos Guararapes",Brazil,558680
+332,Jacareí,Brazil,170356
+436,Jacobina,Brazil,96131
+414,"Jaraguá do Sul",Brazil,102580
+396,Jaú,Brazil,109965
+323,Jequié,Brazil,179128
+440,Ji-Paraná,Brazil,93346
+231,"João Pessoa",Brazil,584029
+245,Joinville,Brazil,428011
+308,Juazeiro,Brazil,201073
+309,"Juazeiro do Norte",Brazil,199636
+241,"Juiz de Fora",Brazil,450288
+267,Jundíaí,Brazil,296127
+356,Lages,Brazil,139570
+397,"Lauro de Freitas",Brazil,109236
+286,Limeira,Brazil,245497
+408,Linhares,Brazil,106278
+244,Londrina,Brazil,432257
+375,Luziânia,Brazil,125597
+376,Macaé,Brazil,125597
+281,Macapá,Brazil,256033
+223,Maceió,Brazil,786288
+312,Magé,Brazil,196147
+215,Manaus,Brazil,1255049
+336,Marabá,Brazil,167795
+343,Maracanaú,Brazil,162022
+315,Marília,Brazil,188691
+271,Maringá,Brazil,286461
+250,Mauá,Brazil,375055
+256,"Moji das Cruzes",Brazil,339194
+378,Moji-Guaçu,Brazil,123782
+272,"Montes Claros",Brazil,286058
+302,Mossoró,Brazil,214901
+227,Natal,Brazil,688955
+348,Nilópolis,Brazil,153383
+239,Niterói,Brazil,459884
+363,"Nossa Senhora do Socorro",Brazil,131351
+331,"Nova Friburgo",Brazil,170697
+221,"Nova Iguaçu",Brazil,862225
+291,"Novo Hamburgo",Brazil,239940
+252,Olinda,Brazil,354732
+228,Osasco,Brazil,659604
+434,Ourinhos,Brazil,96291
+451,Palhoça,Brazil,89465
+379,Palmas,Brazil,121919
+372,Paranaguá,Brazil,126076
+364,Parnaíba,Brazil,129756
+435,Parnamirim,Brazil,96210
+339,"Passo Fundo",Brazil,166343
+424,Passos,Brazil,98570
+448,Patos,Brazil,90519
+386,"Patos de Minas",Brazil,119262
+285,Paulista,Brazil,248473
+430,"Paulo Afonso",Brazil,97291
+262,Pelotas,Brazil,315415
+304,Petrolina,Brazil,210540
+275,Petrópolis,Brazil,279183
+380,Pindamonhangaba,Brazil,121904
+427,Pinhais,Brazil,98198
+259,Piracicaba,Brazil,319104
+454,Poá,Brazil,89236
+365,"Poços de Caldas",Brazil,129683
+278,"Ponta Grossa",Brazil,268013
+214,"Porto Alegre",Brazil,1314032
+264,"Porto Velho",Brazil,309750
+421,"Pouso Alegre",Brazil,100028
+335,"Praia Grande",Brazil,168434
+318,"Presidente Prudente",Brazil,185340
+389,Queimados,Brazil,115020
+213,Recife,Brazil,1378087
+419,Resende,Brazil,100627
+296,"Ribeirão das Neves",Brazil,232685
+401,"Ribeirão Pires",Brazil,108121
+237,"Ribeirão Preto",Brazil,473276
+279,"Rio Branco",Brazil,259537
+342,"Rio Claro",Brazil,163551
+207,"Rio de Janeiro",Brazil,5598953
+321,"Rio Grande",Brazil,182222
+404,"Rio Verde",Brazil,107755
+345,Rondonópolis,Brazil,155115
+402,Sabará,Brazil,107781
+433,Salto,Brazil,96348
+208,Salvador,Brazil,2302832
+330,"Santa Bárbara d´Oeste",Brazil,171657
+407,"Santa Cruz do Sul",Brazil,106734
+341,"Santa Luzia",Brazil,164704
+293,"Santa Maria",Brazil,238473
+393,"Santa Rita",Brazil,113135
+445,"Santana do Livramento",Brazil,91779
+289,Santarém,Brazil,241771
+230,"Santo André",Brazil,630073
+247,Santos,Brazil,408748
+225,"São Bernardo do Campo",Brazil,723132
+361,"São Caetano do Sul",Brazil,133321
+316,"São Carlos",Brazil,187122
+220,"São Gonçalo",Brazil,869254
+243,"São João de Meriti",Brazil,440052
+346,"São José",Brazil,155105
+426,"São José de Ribamar",Brazil,98318
+254,"São José do Rio Preto",Brazil,351944
+234,"São José dos Campos",Brazil,515553
+311,"São José dos Pinhais",Brazil,196884
+314,"São Leopoldo",Brazil,189258
+444,"São Lourenço da Mata",Brazil,91999
+222,"São Luís",Brazil,837588
+206,"São Paulo",Brazil,9968485
+270,"São Vicente",Brazil,286848
+383,"Sapucaia do Sul",Brazil,120217
+265,Serra,Brazil,302666
+428,Sertãozinho,Brazil,98140
+320,"Sete Lagoas",Brazil,182984
+352,Sobral,Brazil,146005
+238,Sorocaba,Brazil,466823
+317,Sumaré,Brazil,186205
+313,Suzano,Brazil,195434
+310,"Taboão da Serra",Brazil,197550
+439,Tatuí,Brazil,93897
+298,Taubaté,Brazil,229130
+399,"Teixeira de Freitas",Brazil,108441
+377,"Teófilo Otoni",Brazil,124489
+226,Teresina,Brazil,691942
+366,Teresópolis,Brazil,128079
+374,Timon,Brazil,125812
+422,Toledo,Brazil,99387
+284,Uberaba,Brazil,249225
+235,Uberlândia,Brazil,487222
+371,Uruguaiana,Brazil,126305
+400,Varginha,Brazil,108314
+303,"Várzea Grande",Brazil,214435
+306,Viamão,Brazil,207557
+261,"Vila Velha",Brazil,318758
+277,Vitória,Brazil,270626
+283,"Vitória da Conquista",Brazil,253587
+392,"Vitória de Santo Antão",Brazil,113595
+290,"Volta Redonda",Brazil,240315
+446,Votorantim,Brazil,91777
+538,"Bandar Seri Begawan",Brunei,21484
+542,Burgas,Bulgaria,195255
+547,Dobric,Bulgaria,100399
+545,Pleven,Bulgaria,121952
+540,Plovdiv,Bulgaria,342584
+543,Ruse,Bulgaria,166467
+546,Sliven,Bulgaria,105530
+539,Sofija,Bulgaria,1122302
+544,"Stara Zagora",Bulgaria,147939
+548,Šumen,Bulgaria,94686
+541,Varna,Bulgaria,299801
+550,Bobo-Dioulasso,"Burkina Faso",300000
+551,Koudougou,"Burkina Faso",105000
+549,Ouagadougou,"Burkina Faso",824000
+552,Bujumbura,Burundi,300000
+1801,Battambang,Cambodia,129800
+1800,"Phnom Penh",Cambodia,570155
+1802,"Siem Reap",Cambodia,105100
+1808,Bafoussam,Cameroon,131000
+1807,Bamenda,Cameroon,138000
+1803,Douala,Cameroon,1448300
+1805,Garoua,Cameroon,177000
+1806,Maroua,Cameroon,143000
+1809,Nkongsamba,Cameroon,112454
+1804,Yaoundé,Cameroon,1372800
+1849,Abbotsford,Canada,105403
+1858,Barrie,Canada,89269
+1825,Brampton,Canada,296711
+1836,Burlington,Canada,145150
+1831,Burnaby,Canada,179209
+1811,Calgary,Canada,768082
+1847,Cambridge,Canada,109186
+1844,"Cape Breton",Canada,114733
+1852,Coquitlam,Canada,101820
+1855,Delta,Canada,95411
+1845,"East York",Canada,114034
+1815,Edmonton,Canada,616306
+1819,Etobicoke,Canada,348845
+1854,Gatineau,Canada,100702
+1848,Gloucester,Canada,107314
+1850,Guelph,Canada,103593
+1846,Halifax,Canada,113910
+1821,Hamilton,Canada,335614
+1857,Kelowna,Canada,89442
+1828,Kitchener,Canada,189959
+1823,Laval,Canada,330393
+1820,London,Canada,339917
+1840,Longueuil,Canada,127977
+1829,Markham,Canada,189098
+1816,Mississauga,Canada,608072
+1810,Montréal,Canada,1016376
+1843,Nepean,Canada,115100
+1813,"North York",Canada,622632
+1838,Oakville,Canada,139192
+1837,Oshawa,Canada,140173
+1822,Ottawa,Canada,335277
+1832,Québec,Canada,167264
+1830,Regina,Canada,180400
+1834,Richmond,Canada,148867
+1841,"Richmond Hill",Canada,116428
+1853,Saanich,Canada,101388
+1839,"Saint Catharines",Canada,136216
+1851,"Saint John´s",Canada,101936
+1827,Saskatoon,Canada,193647
+1817,Scarborough,Canada,594501
+1856,Sudbury,Canada,92686
+1824,Surrey,Canada,304477
+1842,"Thunder Bay",Canada,115913
+1812,Toronto,Canada,688275
+1818,Vancouver,Canada,514008
+1835,Vaughan,Canada,147889
+1826,Windsor,Canada,207588
+1814,Winnipeg,Canada,618477
+1833,York,Canada,154980
+1859,Praia,"Cape Verde",94800
+553,"George Town","Cayman Islands",19600
+1889,Bangui,"Central African Republic",524000
+3338,Moundou,Chad,99500
+3337,N´Djaména,Chad,530965
+559,Antofagasta,Chile,251429
+564,Arica,Chile,189036
+573,Calama,Chile,137265
+566,Chillán,Chile,178182
+562,Concepción,Chile,217664
+576,Copiapó,Chile,120128
+570,Coquimbo,Chile,143353
+580,Coronel,Chile,93061
+578,Curicó,Chile,115766
+567,Iquique,Chile,177892
+572,"La Serena",Chile,137409
+568,"Los Angeles",Chile,158215
+582,Melipilla,Chile,91056
+571,Osorno,Chile,141468
+579,Ovalle,Chile,94854
+555,"Puente Alto",Chile,386236
+569,"Puerto Montt",Chile,152194
+575,"Punta Arenas",Chile,125631
+577,Quilpué,Chile,118857
+563,Rancagua,Chile,212977
+560,"San Bernardo",Chile,241910
+581,"San Pedro de la Paz",Chile,91684
+554,"Santiago de Chile",Chile,4703954
+565,Talca,Chile,187557
+558,Talcahuano,Chile,277752
+561,Temuco,Chile,233041
+574,Valdivia,Chile,133106
+557,Valparaíso,Chile,293800
+556,"Viña del Mar",Chile,312493
+2069,Acheng,China,197595
+1941,"Amoy [Xiamen]",China,627500
+2155,Anda,China,136446
+2147,Ankang,China,142170
+2031,Anqing,China,250718
+1918,Anshan,China,1200000
+2106,Anshun,China,174142
+1967,Anyang,China,420332
+2116,Aqsu,China,164092
+2050,Baicheng,China,217987
+2064,Baiyin,China,204970
+1955,Baoding,China,483155
+1996,Baoji,China,337765
+1925,Baotou,China,980000
+2065,Bei´an,China,204899
+2203,Beihai,China,112673
+2073,Beipiao,China,194301
+1961,Bengbu,China,449245
+1933,Benxi,China,770000
+2161,Binzhou,China,133555
+2241,Bose,China,93009
+2216,Bozhou,China,106346
+2037,Cangzhou,China,242708
+1900,Changchun,China,2812000
+2009,Changde,China,301276
+2167,Changji,China,132260
+1910,Changsha,China,1809800
+2090,Changshu,China,181805
+2000,Changzhi,China,317144
+1947,Changzhou,China,530000
+2183,Chaohu,China,123676
+2047,Chaoyang,China,222394
+2002,Chaozhou,China,313469
+2034,Chengde,China,246799
+1898,Chengdu,China,3361500
+2111,Chenzhou,China,169400
+1992,Chifeng,China,350077
+1892,Chongqing,China,6351600
+2180,Chuzhou,China,125341
+2214,Cixi,China,107329
+2150,Da´an,China,138963
+2154,Dali,China,136554
+1902,Dalian,China,2697000
+1949,Dandong,China,520000
+2222,Danjiangkou,China,103211
+2110,Danyang,China,169603
+1939,Daqing,China,660000
+1931,Datong,China,800000
+2082,Daxian,China,188101
+2088,Deyang,China,182488
+2070,Dezhou,China,195485
+2077,Dongtai,China,192247
+2004,Dongwan,China,308669
+2013,Dongying,China,281728
+2185,Dujiangyan,China,123357
+2040,Dunhua,China,235100
+2164,Duyun,China,132971
+2239,Emeishan,China,94000
+2240,Enshi,China,93056
+2080,Ezhou,China,190123
+2074,Fengcheng,China,193784
+2006,Foshan,China,303160
+2218,Fu´an,China,105265
+2223,Fujin,China,103104
+2107,Fuling,China,173878
+2232,Fuqing,China,99193
+1919,Fushun,China,1200000
+1940,Fuxin,China,640000
+2097,Fuyang,China,179572
+2075,Fuyu,China,192981
+1912,Fuzhou,China,1593800
+2048,Ganzhou,China,220129
+2054,Gejiu,China,214294
+2100,Ghulja,China,177193
+2045,Gongziling,China,226569
+2225,Guangshui,China,102770
+2089,Guangyuan,China,182241
+2200,Guigang,China,114025
+1983,Guilin,China,364130
+1914,Guiyang,China,1465200
+2062,Haicheng,China,205560
+1959,Haikou,China,454300
+2092,Hailar,China,180650
+2160,Hailun,China,133565
+2230,Haining,China,100478
+2121,Hami,China,161315
+1928,Handan,China,840000
+1905,Hangzhou,China,2190500
+2109,Hanzhong,China,169930
+1895,Harbin,China,4289800
+2056,Hebi,China,212976
+1916,Hefei,China,1369100
+1950,Hegang,China,520000
+2221,Hengshui,China,104269
+1954,Hengyang,China,487148
+2190,Heyuan,China,120101
+2081,Heze,China,189293
+1927,Hohhot,China,916700
+2079,Honghu,China,190772
+2196,Hongjiang,China,116188
+2103,Huadian,China,175873
+2171,Huai´an,China,131149
+1981,Huaibei,China,366549
+2178,Huaihua,China,126785
+1937,Huainan,China,700000
+2039,Huaiyin,China,239675
+2226,Huangshan,China,102628
+1958,Huangshi,China,457601
+2252,Huangyan,China,89288
+2250,Huaying,China,89400
+2122,Huizhou,China,161023
+1956,Hunjiang,China,482043
+2049,Huzhou,China,218071
+2137,Ji´an,China,148583
+1952,Jiamusi,China,493409
+2042,Jiangmen,China,230587
+2055,Jiangyin,China,213659
+2104,Jiangyou,China,175753
+2101,Jiaohe,China,176367
+2188,Jiaonan,China,121397
+2131,Jiaozhou,China,153364
+1972,Jiaozuo,China,409100
+2057,Jiaxing,China,211526
+2234,Jieyang,China,98531
+1923,Jilin,China,1040000
+1904,Jinan,China,2278100
+2217,Jinchang,China,105287
+2156,Jincheng,China,136396
+2016,Jingdezhen,China,281183
+2143,Jinhua,China,144280
+2117,Jining,China,163552
+2021,Jining,China,265248
+2123,Jinmen,China,160794
+1987,Jinxi,China,357052
+2238,Jinzhou,China,95761
+1944,Jinzhou,China,570000
+2012,Jiujiang,China,291187
+2094,Jiutai,China,180130
+1938,Jixi,China,683885
+2249,Junan,China,90222
+1951,Kaifeng,China,510000
+2201,Kaili,China,113958
+2181,Kaiyuan,China,124219
+2243,Kaiyuan,China,91999
+1897,"Kanton [Guangzhou]",China,4256300
+2126,Korla,China,159344
+1909,Kunming,China,1829500
+2229,Kunshan,China,102052
+2194,Kuytun,China,118553
+2033,Laiwu,China,246833
+2152,Laiyang,China,137080
+2067,Laizhou,China,198664
+2139,Langfang,China,148105
+1913,Lanzhou,China,1565800
+2184,Laohekou,China,123366
+2172,Leiyang,China,130115
+2151,Lengshuijiang,China,137994
+1995,Leshan,China,341128
+2192,Lhasa,China,120000
+2130,Liangcheng,China,156307
+2193,Lianyuan,China,118858
+1989,Lianyungang,China,354139
+2061,Liaocheng,China,207844
+1953,Liaoyang,China,492559
+1988,Liaoyuan,China,354141
+2211,Liling,China,108504
+2187,Linchuan,China,121949
+2083,Linfen,China,187309
+2246,Linhai,China,90870
+2162,Linhe,China,133183
+2182,Linqing,China,123958
+1997,Linyi,China,324720
+2144,Liu´an,China,144248
+1984,Liupanshui,China,363954
+1942,Liuzhou,China,610000
+2208,Liyang,China,109520
+2149,Longjing,China,139417
+2138,Longkou,China,148362
+2157,Longyan,China,134481
+2175,Loudi,China,128418
+2179,Luohe,China,126438
+1934,Luoyang,China,760000
+2024,Luzhou,China,262892
+2005,Ma´anshan,China,305421
+2191,Manzhouli,China,120023
+2098,Maoming,China,178683
+2059,Meihekou,China,209038
+2168,Meixian,China,132156
+2023,Mianyang,China,262947
+2165,Mishan,China,132744
+1945,Mudanjiang,China,570000
+1911,Nanchang,China,1691600
+2093,Nanchong,China,180273
+1899,"Nanking [Nanjing]",China,2870300
+1920,Nanning,China,1161800
+2071,Nanping,China,195064
+1994,Nantong,China,343341
+2036,Nanyang,China,243303
+2027,Neijiang,China,256012
+1915,Ningbo,China,1371200
+1985,Panjin,China,362773
+1968,Panzhihua,China,415466
+1891,Peking,China,7472000
+1969,Pingdingshan,China,410775
+2136,Pingdu,China,150123
+2231,Pingliang,China,99265
+1965,Pingxiang,China,425579
+2251,Pingyi,China,89373
+2195,Puqi,China,117264
+2245,Putian,China,91030
+2102,Puyang,China,175988
+2068,Qaramay,China,197602
+2105,Qashqar,China,174570
+2063,Qianjiang,China,205504
+2177,Qidong,China,126872
+1903,Qingdao,China,2596000
+2115,Qingyuan,China,164641
+2176,Qingzhou,China,128258
+1982,Qinhuangdao,China,364972
+2197,Qinzhou,China,114586
+1922,Qiqihar,China,1070000
+2053,Qitaihe,China,214957
+2086,Quanzhou,China,185154
+2099,Qujing,China,178669
+2205,Quzhou,China,112373
+2198,Renqiu,China,114256
+2087,Rizhao,China,185048
+2128,Rui´an,China,156468
+2189,Sanmenxia,China,120523
+2124,Sanming,China,160691
+2224,Sanya,China,102820
+1890,Shanghai,China,9696300
+2113,Shangqiu,China,164880
+2166,Shangrao,China,132455
+2051,Shangzi,China,215373
+1943,Shantou,China,580000
+2213,Shanwei,China,107847
+1993,Shaoguan,China,350043
+2248,Shaowu,China,90286
+2096,Shaoxing,China,179818
+2032,Shaoyang,China,247227
+2014,Shashi,China,281352
+1896,Shenyang,China,4265200
+1926,Shenzhen,China,950500
+2010,Shihezi,China,299676
+1907,Shijiazhuang,China,2041500
+2220,Shishou,China,104571
+2019,Shiyan,China,273786
+2026,Shizuishan,China,257862
+2145,Shuangcheng,China,142659
+1976,Shuangyashan,China,386081
+1999,Siping,China,317223
+2044,Suihua,China,227881
+2141,Suining,China,146086
+2146,Suizhou,China,142302
+2219,Suqian,China,105021
+1935,Suzhou,China,710000
+2133,Suzhou,China,151862
+1991,Tai´an,China,350696
+1908,Taiyuan,China,1968400
+2132,Taizhou,China,152442
+1924,Tangshan,China,1040000
+2135,Taonan,China,150168
+2001,Tengzhou,China,315083
+1893,Tianjin,China,5286800
+2084,Tianmen,China,186332
+2035,Tianshui,China,244974
+2170,Tiefa,China,131807
+2020,Tieli,China,265683
+2029,Tieling,China,254842
+2236,"Tong Xian",China,97168
+2017,Tongchuan,China,280657
+1998,Tonghua,China,324600
+2028,Tongliao,China,255129
+2043,Tongling,China,228017
+2244,Tumen,China,91471
+2125,Ulanhot,China,159538
+1917,"Urumtši [Ürümqi]",China,1310100
+2030,Wafangdian,China,251733
+2127,Wanxian,China,156823
+1963,Weifang,China,428522
+2174,Weihai,China,128888
+2148,Weinan,China,140169
+2159,Wendeng,China,133910
+1973,Wenzhou,China,401871
+2022,Wuhai,China,264081
+1894,Wuhan,China,4344600
+1964,Wuhu,China,425740
+2163,Wuwei,China,133101
+1929,Wuxi,China,830000
+2058,Wuzhou,China,210452
+1901,Xi´an,China,2761400
+1970,Xiangfan,China,410407
+1962,Xiangtan,China,441968
+2153,Xianning,China,136811
+2046,Xiantao,China,222884
+1990,Xianyang,China,352125
+2112,Xiaogan,China,166280
+2118,Xiaoshan,China,162930
+2158,Xichang,China,134419
+2247,"Xilin Hot",China,90646
+2227,Xingcheng,China,102384
+2120,Xinghua,China,161910
+2008,Xingtai,China,302789
+1936,Xining,China,700200
+2015,Xintai,China,281248
+1957,Xinxiang,China,473762
+2076,Xinyang,China,192509
+2108,Xinyu,China,173524
+2233,Xinzhou,China,98667
+2204,Xuangzhou,China,112673
+2060,Xuchang,China,208815
+1930,Xuzhou,China,810000
+2237,Ya´an,China,95900
+1978,Yakeshi,China,377869
+2202,Yan´an,China,113277
+2011,Yancheng,China,296831
+2052,Yangjiang,China,215196
+1986,Yangquan,China,362268
+2003,Yangzhou,China,312892
+2041,Yanji,China,230892
+1960,Yantai,China,452127
+2038,Yibin,China,241019
+1979,Yichang,China,371601
+1932,Yichun,China,800000
+2134,Yichun,China,151585
+1946,Yinchuan,China,544500
+1966,Yingkou,China,421589
+2066,Yixing,China,200824
+2085,Yiyang,China,185818
+2209,Yizheng,China,109268
+2206,Yong´an,China,111762
+2215,Yuanjiang,China,107004
+2078,Yuci,China,191356
+2007,Yueyang,China,302800
+2142,Yulin,China,144467
+2210,Yumen,China,109234
+2212,Yuncheng,China,108359
+2169,Yushu,China,131861
+2199,Yuyao,China,114065
+2242,Yuzhou,China,92889
+2173,Zalantun,China,130031
+2119,Zaoyang,China,162198
+1977,Zaozhuang,China,380846
+2235,Zhangjiagang,China,97994
+1948,Zhangjiakou,China,530000
+1974,Zhangjiang,China,400997
+2091,Zhangzhou,China,181424
+2095,Zhaodong,China,179976
+2072,Zhaoqing,China,194784
+1906,Zhengzhou,China,2107200
+1980,Zhenjiang,China,368316
+2018,Zhongshan,China,278829
+2140,Zhoukou,China,146288
+2129,Zhoushan,China,156317
+2228,Zhucheng,China,102134
+2114,Zhuhai,China,164747
+2186,Zhumadian,China,123232
+1971,Zhuzhou,China,409924
+1921,Zibo,China,1140000
+1975,Zigong,China,393184
+2207,Zixing,China,110048
+2025,Zunyi,China,261862
+1791,"Flying Fish Cove","Christmas Island",700
+2316,Bantam,"Cocos (Keeling) Islands",503
+2317,"West Island","Cocos (Keeling) Islands",167
+2272,Armenia,Colombia,288977
+2283,Barrancabermeja,Colombia,178020
+2260,Barranquilla,Colombia,1223260
+2268,Bello,Colombia,333470
+2263,Bucaramanga,Colombia,515555
+2279,Buenaventura,Colombia,224336
+2289,Buga,Colombia,110699
+2258,Cali,Colombia,2077386
+2261,Cartagena,Colombia,805757
+2287,Cartago,Colombia,125884
+2262,Cúcuta,Colombia,606932
+2284,"Dos Quebradas",Colombia,159363
+2286,Envigado,Colombia,135848
+2291,Florencia,Colombia,108574
+2280,Floridablanca,Colombia,221913
+2288,Girardot,Colombia,110963
+2294,Giron,Colombia,90688
+2264,Ibagué,Colombia,393664
+2277,Itagüí,Colombia,228985
+2292,Maicao,Colombia,108053
+2267,Manizales,Colombia,337580
+2259,Medellín,Colombia,1861265
+2276,Montería,Colombia,248245
+2270,Neiva,Colombia,300052
+2278,Palmira,Colombia,226509
+2269,Pasto,Colombia,332396
+2265,Pereira,Colombia,381725
+2282,Popayán,Colombia,200719
+2266,"Santa Marta",Colombia,359147
+2257,"Santafé de Bogotá",Colombia,6260862
+2281,Sincelejo,Colombia,220704
+2274,Soacha,Colombia,272058
+2293,Sogamoso,Colombia,107728
+2271,Soledad,Colombia,295058
+2285,Tuluá,Colombia,152488
+2290,Tunja,Colombia,109740
+2275,Valledupar,Colombia,263247
+2273,Villavicencio,Colombia,273140
+2295,Moroni,Comoros,36000
+2296,Brazzaville,Congo,950000
+2297,Pointe-Noire,Congo,500000
+2311,Boma,"Congo, The Democratic Republic of the",135284
+2305,Bukavu,"Congo, The Democratic Republic of the",201569
+2313,Butembo,"Congo, The Democratic Republic of the",109406
+2314,Goma,"Congo, The Democratic Republic of the",109094
+2315,Kalemie,"Congo, The Democratic Republic of the",101309
+2303,Kananga,"Congo, The Democratic Republic of the",393030
+2306,Kikwit,"Congo, The Democratic Republic of the",182142
+2298,Kinshasa,"Congo, The Democratic Republic of the",5064000
+2302,Kisangani,"Congo, The Democratic Republic of the",417517
+2301,Kolwezi,"Congo, The Democratic Republic of the",417810
+2304,Likasi,"Congo, The Democratic Republic of the",299118
+2299,Lubumbashi,"Congo, The Democratic Republic of the",851381
+2308,Matadi,"Congo, The Democratic Republic of the",172730
+2309,Mbandaka,"Congo, The Democratic Republic of the",169841
+2300,Mbuji-Mayi,"Congo, The Democratic Republic of the",806475
+2310,Mwene-Ditu,"Congo, The Democratic Republic of the",137459
+2307,Tshikapa,"Congo, The Democratic Republic of the",180860
+2312,Uvira,"Congo, The Democratic Republic of the",115590
+583,Avarua,"Cook Islands",11900
+584,"San José","Costa Rica",339131
+2812,Abidjan,"Côte d’Ivoire",2500000
+2813,Bouaké,"Côte d’Ivoire",329850
+2815,Daloa,"Côte d’Ivoire",121842
+2816,Korhogo,"Côte d’Ivoire",109445
+2814,Yamoussoukro,"Côte d’Ivoire",130000
+2412,Osijek,Croatia,104761
+2411,Rijeka,Croatia,167964
+2410,Split,Croatia,189388
+2409,Zagreb,Croatia,706770
+2420,Bayamo,Cuba,141000
+2415,Camagüey,Cuba,298726
+2426,"Ciego de Ávila",Cuba,98505
+2421,Cienfuegos,Cuba,132770
+2418,Guantánamo,Cuba,205078
+2416,Holguín,Cuba,249492
+2413,"La Habana",Cuba,2256000
+2424,Manzanillo,Cuba,109350
+2423,Matanzas,Cuba,123273
+2419,"Pinar del Río",Cuba,142100
+2425,Sancti-Spíritus,Cuba,100751
+2417,"Santa Clara",Cuba,207350
+2414,"Santiago de Cuba",Cuba,433180

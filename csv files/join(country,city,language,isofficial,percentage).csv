@@ -1,0 +1,1001 @@
+Country_Name,City_Name,Language,IsOfficial,Percentage
+Afghanistan,Herat,Pashto,T,52.4
+Afghanistan,Herat,Dari,T,32.1
+Afghanistan,Herat,Uzbek,F,8.8
+Afghanistan,Herat,Turkmenian,F,1.9
+Afghanistan,Herat,Balochi,F,0.9
+Afghanistan,Kabul,Pashto,T,52.4
+Afghanistan,Kabul,Dari,T,32.1
+Afghanistan,Kabul,Uzbek,F,8.8
+Afghanistan,Kabul,Turkmenian,F,1.9
+Afghanistan,Kabul,Balochi,F,0.9
+Afghanistan,Mazar-e-Sharif,Pashto,T,52.4
+Afghanistan,Mazar-e-Sharif,Dari,T,32.1
+Afghanistan,Mazar-e-Sharif,Uzbek,F,8.8
+Afghanistan,Mazar-e-Sharif,Turkmenian,F,1.9
+Afghanistan,Mazar-e-Sharif,Balochi,F,0.9
+Afghanistan,Qandahar,Pashto,T,52.4
+Afghanistan,Qandahar,Dari,T,32.1
+Afghanistan,Qandahar,Uzbek,F,8.8
+Afghanistan,Qandahar,Turkmenian,F,1.9
+Afghanistan,Qandahar,Balochi,F,0.9
+Albania,Tirana,Albaniana,T,97.9
+Albania,Tirana,Greek,F,1.8
+Albania,Tirana,Macedonian,F,0.1
+Algeria,Alger,Arabic,T,86.0
+Algeria,Alger,Berberi,F,14.0
+Algeria,Annaba,Arabic,T,86.0
+Algeria,Annaba,Berberi,F,14.0
+Algeria,Batna,Arabic,T,86.0
+Algeria,Batna,Berberi,F,14.0
+Algeria,Béchar,Arabic,T,86.0
+Algeria,Béchar,Berberi,F,14.0
+Algeria,Béjaïa,Arabic,T,86.0
+Algeria,Béjaïa,Berberi,F,14.0
+Algeria,Biskra,Arabic,T,86.0
+Algeria,Biskra,Berberi,F,14.0
+Algeria,"Blida (el-Boulaida)",Arabic,T,86.0
+Algeria,"Blida (el-Boulaida)",Berberi,F,14.0
+Algeria,Constantine,Arabic,T,86.0
+Algeria,Constantine,Berberi,F,14.0
+Algeria,"Ech-Chleff (el-Asnam)",Arabic,T,86.0
+Algeria,"Ech-Chleff (el-Asnam)",Berberi,F,14.0
+Algeria,Ghardaïa,Arabic,T,86.0
+Algeria,Ghardaïa,Berberi,F,14.0
+Algeria,Mostaganem,Arabic,T,86.0
+Algeria,Mostaganem,Berberi,F,14.0
+Algeria,Oran,Arabic,T,86.0
+Algeria,Oran,Berberi,F,14.0
+Algeria,Sétif,Arabic,T,86.0
+Algeria,Sétif,Berberi,F,14.0
+Algeria,"Sidi Bel Abbès",Arabic,T,86.0
+Algeria,"Sidi Bel Abbès",Berberi,F,14.0
+Algeria,Skikda,Arabic,T,86.0
+Algeria,Skikda,Berberi,F,14.0
+Algeria,Tébessa,Arabic,T,86.0
+Algeria,Tébessa,Berberi,F,14.0
+Algeria,Tiaret,Arabic,T,86.0
+Algeria,Tiaret,Berberi,F,14.0
+Algeria,"Tlemcen (Tilimsen)",Arabic,T,86.0
+Algeria,"Tlemcen (Tilimsen)",Berberi,F,14.0
+"American Samoa",Fagatogo,Samoan,T,90.6
+"American Samoa",Fagatogo,Tongan,F,3.1
+"American Samoa",Fagatogo,English,T,3.1
+"American Samoa",Tafuna,Samoan,T,90.6
+"American Samoa",Tafuna,English,T,3.1
+"American Samoa",Tafuna,Tongan,F,3.1
+Andorra,"Andorra la Vella",Spanish,F,44.6
+Andorra,"Andorra la Vella",Catalan,T,32.3
+Andorra,"Andorra la Vella",Portuguese,F,10.8
+Andorra,"Andorra la Vella",French,F,6.2
+Angola,Benguela,Ovimbundu,F,37.2
+Angola,Benguela,Mbundu,F,21.6
+Angola,Benguela,Kongo,F,13.2
+Angola,Benguela,Luimbe-nganguela,F,5.4
+Angola,Benguela,Nyaneka-nkhumbi,F,5.4
+Angola,Benguela,Chokwe,F,4.2
+Angola,Benguela,Luvale,F,3.6
+Angola,Benguela,Luchazi,F,2.4
+Angola,Benguela,Ambo,F,2.4
+Angola,Huambo,Ovimbundu,F,37.2
+Angola,Huambo,Mbundu,F,21.6
+Angola,Huambo,Kongo,F,13.2
+Angola,Huambo,Nyaneka-nkhumbi,F,5.4
+Angola,Huambo,Luimbe-nganguela,F,5.4
+Angola,Huambo,Chokwe,F,4.2
+Angola,Huambo,Luvale,F,3.6
+Angola,Huambo,Ambo,F,2.4
+Angola,Huambo,Luchazi,F,2.4
+Angola,Lobito,Ovimbundu,F,37.2
+Angola,Lobito,Mbundu,F,21.6
+Angola,Lobito,Kongo,F,13.2
+Angola,Lobito,Luimbe-nganguela,F,5.4
+Angola,Lobito,Nyaneka-nkhumbi,F,5.4
+Angola,Lobito,Chokwe,F,4.2
+Angola,Lobito,Luvale,F,3.6
+Angola,Lobito,Ambo,F,2.4
+Angola,Lobito,Luchazi,F,2.4
+Angola,Luanda,Ovimbundu,F,37.2
+Angola,Luanda,Mbundu,F,21.6
+Angola,Luanda,Kongo,F,13.2
+Angola,Luanda,Nyaneka-nkhumbi,F,5.4
+Angola,Luanda,Luimbe-nganguela,F,5.4
+Angola,Luanda,Chokwe,F,4.2
+Angola,Luanda,Luvale,F,3.6
+Angola,Luanda,Luchazi,F,2.4
+Angola,Luanda,Ambo,F,2.4
+Angola,Namibe,Ovimbundu,F,37.2
+Angola,Namibe,Mbundu,F,21.6
+Angola,Namibe,Kongo,F,13.2
+Angola,Namibe,Luimbe-nganguela,F,5.4
+Angola,Namibe,Nyaneka-nkhumbi,F,5.4
+Angola,Namibe,Chokwe,F,4.2
+Angola,Namibe,Luvale,F,3.6
+Angola,Namibe,Luchazi,F,2.4
+Angola,Namibe,Ambo,F,2.4
+Anguilla,"South Hill",English,T,0.0
+Anguilla,"The Valley",English,T,0.0
+Antarctica,NULL,NULL,NULL,NULL
+"Antigua and Barbuda","Saint John´s","Creole English",F,95.7
+"Antigua and Barbuda","Saint John´s",English,T,0.0
+Argentina,"Almirante Brown",Spanish,T,96.8
+Argentina,"Almirante Brown",Italian,F,1.7
+Argentina,"Almirante Brown","Indian Languages",F,0.3
+Argentina,Avellaneda,Spanish,T,96.8
+Argentina,Avellaneda,Italian,F,1.7
+Argentina,Avellaneda,"Indian Languages",F,0.3
+Argentina,"Bahía Blanca",Spanish,T,96.8
+Argentina,"Bahía Blanca",Italian,F,1.7
+Argentina,"Bahía Blanca","Indian Languages",F,0.3
+Argentina,Berazategui,Spanish,T,96.8
+Argentina,Berazategui,Italian,F,1.7
+Argentina,Berazategui,"Indian Languages",F,0.3
+Argentina,"Buenos Aires",Spanish,T,96.8
+Argentina,"Buenos Aires",Italian,F,1.7
+Argentina,"Buenos Aires","Indian Languages",F,0.3
+Argentina,"Comodoro Rivadavia",Spanish,T,96.8
+Argentina,"Comodoro Rivadavia",Italian,F,1.7
+Argentina,"Comodoro Rivadavia","Indian Languages",F,0.3
+Argentina,Concordia,Spanish,T,96.8
+Argentina,Concordia,Italian,F,1.7
+Argentina,Concordia,"Indian Languages",F,0.3
+Argentina,Córdoba,Spanish,T,96.8
+Argentina,Córdoba,Italian,F,1.7
+Argentina,Córdoba,"Indian Languages",F,0.3
+Argentina,Corrientes,Spanish,T,96.8
+Argentina,Corrientes,Italian,F,1.7
+Argentina,Corrientes,"Indian Languages",F,0.3
+Argentina,Escobar,Spanish,T,96.8
+Argentina,Escobar,Italian,F,1.7
+Argentina,Escobar,"Indian Languages",F,0.3
+Argentina,"Esteban Echeverría",Spanish,T,96.8
+Argentina,"Esteban Echeverría",Italian,F,1.7
+Argentina,"Esteban Echeverría","Indian Languages",F,0.3
+Argentina,Ezeiza,Spanish,T,96.8
+Argentina,Ezeiza,Italian,F,1.7
+Argentina,Ezeiza,"Indian Languages",F,0.3
+Argentina,"Florencio Varela",Spanish,T,96.8
+Argentina,"Florencio Varela",Italian,F,1.7
+Argentina,"Florencio Varela","Indian Languages",F,0.3
+Argentina,Formosa,Spanish,T,96.8
+Argentina,Formosa,Italian,F,1.7
+Argentina,Formosa,"Indian Languages",F,0.3
+Argentina,"General San Martín",Spanish,T,96.8
+Argentina,"General San Martín",Italian,F,1.7
+Argentina,"General San Martín","Indian Languages",F,0.3
+Argentina,"Godoy Cruz",Spanish,T,96.8
+Argentina,"Godoy Cruz",Italian,F,1.7
+Argentina,"Godoy Cruz","Indian Languages",F,0.3
+Argentina,Guaymallén,Spanish,T,96.8
+Argentina,Guaymallén,Italian,F,1.7
+Argentina,Guaymallén,"Indian Languages",F,0.3
+Argentina,Hurlingham,Spanish,T,96.8
+Argentina,Hurlingham,Italian,F,1.7
+Argentina,Hurlingham,"Indian Languages",F,0.3
+Argentina,Ituzaingó,Spanish,T,96.8
+Argentina,Ituzaingó,Italian,F,1.7
+Argentina,Ituzaingó,"Indian Languages",F,0.3
+Argentina,"José C. Paz",Spanish,T,96.8
+Argentina,"José C. Paz",Italian,F,1.7
+Argentina,"José C. Paz","Indian Languages",F,0.3
+Argentina,"La Matanza",Spanish,T,96.8
+Argentina,"La Matanza",Italian,F,1.7
+Argentina,"La Matanza","Indian Languages",F,0.3
+Argentina,"La Plata",Spanish,T,96.8
+Argentina,"La Plata",Italian,F,1.7
+Argentina,"La Plata","Indian Languages",F,0.3
+Argentina,"La Rioja",Spanish,T,96.8
+Argentina,"La Rioja",Italian,F,1.7
+Argentina,"La Rioja","Indian Languages",F,0.3
+Argentina,Lanús,Spanish,T,96.8
+Argentina,Lanús,Italian,F,1.7
+Argentina,Lanús,"Indian Languages",F,0.3
+Argentina,"Las Heras",Spanish,T,96.8
+Argentina,"Las Heras",Italian,F,1.7
+Argentina,"Las Heras","Indian Languages",F,0.3
+Argentina,"Lomas de Zamora",Spanish,T,96.8
+Argentina,"Lomas de Zamora",Italian,F,1.7
+Argentina,"Lomas de Zamora","Indian Languages",F,0.3
+Argentina,"Malvinas Argentinas",Spanish,T,96.8
+Argentina,"Malvinas Argentinas",Italian,F,1.7
+Argentina,"Malvinas Argentinas","Indian Languages",F,0.3
+Argentina,"Mar del Plata",Spanish,T,96.8
+Argentina,"Mar del Plata",Italian,F,1.7
+Argentina,"Mar del Plata","Indian Languages",F,0.3
+Argentina,Mendoza,Spanish,T,96.8
+Argentina,Mendoza,Italian,F,1.7
+Argentina,Mendoza,"Indian Languages",F,0.3
+Argentina,Merlo,Spanish,T,96.8
+Argentina,Merlo,Italian,F,1.7
+Argentina,Merlo,"Indian Languages",F,0.3
+Argentina,Moreno,Spanish,T,96.8
+Argentina,Moreno,Italian,F,1.7
+Argentina,Moreno,"Indian Languages",F,0.3
+Argentina,Morón,Spanish,T,96.8
+Argentina,Morón,Italian,F,1.7
+Argentina,Morón,"Indian Languages",F,0.3
+Argentina,Neuquén,Spanish,T,96.8
+Argentina,Neuquén,Italian,F,1.7
+Argentina,Neuquén,"Indian Languages",F,0.3
+Argentina,Paraná,Spanish,T,96.8
+Argentina,Paraná,Italian,F,1.7
+Argentina,Paraná,"Indian Languages",F,0.3
+Argentina,Pilar,Spanish,T,96.8
+Argentina,Pilar,Italian,F,1.7
+Argentina,Pilar,"Indian Languages",F,0.3
+Argentina,Posadas,Spanish,T,96.8
+Argentina,Posadas,Italian,F,1.7
+Argentina,Posadas,"Indian Languages",F,0.3
+Argentina,Quilmes,Spanish,T,96.8
+Argentina,Quilmes,Italian,F,1.7
+Argentina,Quilmes,"Indian Languages",F,0.3
+Argentina,Resistencia,Spanish,T,96.8
+Argentina,Resistencia,Italian,F,1.7
+Argentina,Resistencia,"Indian Languages",F,0.3
+Argentina,"Río Cuarto",Spanish,T,96.8
+Argentina,"Río Cuarto",Italian,F,1.7
+Argentina,"Río Cuarto","Indian Languages",F,0.3
+Argentina,Rosario,Spanish,T,96.8
+Argentina,Rosario,Italian,F,1.7
+Argentina,Rosario,"Indian Languages",F,0.3
+Argentina,Salta,Spanish,T,96.8
+Argentina,Salta,Italian,F,1.7
+Argentina,Salta,"Indian Languages",F,0.3
+Argentina,"San Fernando",Spanish,T,96.8
+Argentina,"San Fernando",Italian,F,1.7
+Argentina,"San Fernando","Indian Languages",F,0.3
+Argentina,"San Fernando del Valle de Cata",Spanish,T,96.8
+Argentina,"San Fernando del Valle de Cata",Italian,F,1.7
+Argentina,"San Fernando del Valle de Cata","Indian Languages",F,0.3
+Argentina,"San Isidro",Spanish,T,96.8
+Argentina,"San Isidro",Italian,F,1.7
+Argentina,"San Isidro","Indian Languages",F,0.3
+Argentina,"San Juan",Spanish,T,96.8
+Argentina,"San Juan",Italian,F,1.7
+Argentina,"San Juan","Indian Languages",F,0.3
+Argentina,"San Luis",Spanish,T,96.8
+Argentina,"San Luis",Italian,F,1.7
+Argentina,"San Luis","Indian Languages",F,0.3
+Argentina,"San Miguel",Spanish,T,96.8
+Argentina,"San Miguel",Italian,F,1.7
+Argentina,"San Miguel","Indian Languages",F,0.3
+Argentina,"San Miguel de Tucumán",Spanish,T,96.8
+Argentina,"San Miguel de Tucumán",Italian,F,1.7
+Argentina,"San Miguel de Tucumán","Indian Languages",F,0.3
+Argentina,"San Nicolás de los Arroyos",Spanish,T,96.8
+Argentina,"San Nicolás de los Arroyos",Italian,F,1.7
+Argentina,"San Nicolás de los Arroyos","Indian Languages",F,0.3
+Argentina,"San Rafael",Spanish,T,96.8
+Argentina,"San Rafael",Italian,F,1.7
+Argentina,"San Rafael","Indian Languages",F,0.3
+Argentina,"San Salvador de Jujuy",Spanish,T,96.8
+Argentina,"San Salvador de Jujuy",Italian,F,1.7
+Argentina,"San Salvador de Jujuy","Indian Languages",F,0.3
+Argentina,"Santa Fé",Spanish,T,96.8
+Argentina,"Santa Fé",Italian,F,1.7
+Argentina,"Santa Fé","Indian Languages",F,0.3
+Argentina,"Santiago del Estero",Spanish,T,96.8
+Argentina,"Santiago del Estero",Italian,F,1.7
+Argentina,"Santiago del Estero","Indian Languages",F,0.3
+Argentina,Tandil,Spanish,T,96.8
+Argentina,Tandil,Italian,F,1.7
+Argentina,Tandil,"Indian Languages",F,0.3
+Argentina,Tigre,Spanish,T,96.8
+Argentina,Tigre,Italian,F,1.7
+Argentina,Tigre,"Indian Languages",F,0.3
+Argentina,"Tres de Febrero",Spanish,T,96.8
+Argentina,"Tres de Febrero",Italian,F,1.7
+Argentina,"Tres de Febrero","Indian Languages",F,0.3
+Argentina,"Vicente López",Spanish,T,96.8
+Argentina,"Vicente López",Italian,F,1.7
+Argentina,"Vicente López","Indian Languages",F,0.3
+Armenia,Gjumri,Armenian,T,93.4
+Armenia,Gjumri,Azerbaijani,F,2.6
+Armenia,Vanadzor,Armenian,T,93.4
+Armenia,Vanadzor,Azerbaijani,F,2.6
+Armenia,Yerevan,Armenian,T,93.4
+Armenia,Yerevan,Azerbaijani,F,2.6
+Aruba,Oranjestad,Papiamento,F,76.7
+Aruba,Oranjestad,English,F,9.5
+Aruba,Oranjestad,Spanish,F,7.4
+Aruba,Oranjestad,Dutch,T,5.3
+Australia,Adelaide,English,T,81.2
+Australia,Adelaide,Italian,F,2.2
+Australia,Adelaide,Greek,F,1.6
+Australia,Adelaide,"Canton Chinese",F,1.1
+Australia,Adelaide,Arabic,F,1.0
+Australia,Adelaide,Vietnamese,F,0.8
+Australia,Adelaide,German,F,0.6
+Australia,Adelaide,Serbo-Croatian,F,0.6
+Australia,Brisbane,English,T,81.2
+Australia,Brisbane,Italian,F,2.2
+Australia,Brisbane,Greek,F,1.6
+Australia,Brisbane,"Canton Chinese",F,1.1
+Australia,Brisbane,Arabic,F,1.0
+Australia,Brisbane,Vietnamese,F,0.8
+Australia,Brisbane,Serbo-Croatian,F,0.6
+Australia,Brisbane,German,F,0.6
+Australia,Cairns,English,T,81.2
+Australia,Cairns,Italian,F,2.2
+Australia,Cairns,Greek,F,1.6
+Australia,Cairns,"Canton Chinese",F,1.1
+Australia,Cairns,Arabic,F,1.0
+Australia,Cairns,Vietnamese,F,0.8
+Australia,Cairns,German,F,0.6
+Australia,Cairns,Serbo-Croatian,F,0.6
+Australia,Canberra,English,T,81.2
+Australia,Canberra,Italian,F,2.2
+Australia,Canberra,Greek,F,1.6
+Australia,Canberra,"Canton Chinese",F,1.1
+Australia,Canberra,Arabic,F,1.0
+Australia,Canberra,Vietnamese,F,0.8
+Australia,Canberra,German,F,0.6
+Australia,Canberra,Serbo-Croatian,F,0.6
+Australia,"Central Coast",English,T,81.2
+Australia,"Central Coast",Italian,F,2.2
+Australia,"Central Coast",Greek,F,1.6
+Australia,"Central Coast","Canton Chinese",F,1.1
+Australia,"Central Coast",Arabic,F,1.0
+Australia,"Central Coast",Vietnamese,F,0.8
+Australia,"Central Coast",Serbo-Croatian,F,0.6
+Australia,"Central Coast",German,F,0.6
+Australia,Geelong,English,T,81.2
+Australia,Geelong,Italian,F,2.2
+Australia,Geelong,Greek,F,1.6
+Australia,Geelong,"Canton Chinese",F,1.1
+Australia,Geelong,Arabic,F,1.0
+Australia,Geelong,Vietnamese,F,0.8
+Australia,Geelong,Serbo-Croatian,F,0.6
+Australia,Geelong,German,F,0.6
+Australia,"Gold Coast",English,T,81.2
+Australia,"Gold Coast",Italian,F,2.2
+Australia,"Gold Coast",Greek,F,1.6
+Australia,"Gold Coast","Canton Chinese",F,1.1
+Australia,"Gold Coast",Arabic,F,1.0
+Australia,"Gold Coast",Vietnamese,F,0.8
+Australia,"Gold Coast",Serbo-Croatian,F,0.6
+Australia,"Gold Coast",German,F,0.6
+Australia,Hobart,English,T,81.2
+Australia,Hobart,Italian,F,2.2
+Australia,Hobart,Greek,F,1.6
+Australia,Hobart,"Canton Chinese",F,1.1
+Australia,Hobart,Arabic,F,1.0
+Australia,Hobart,Vietnamese,F,0.8
+Australia,Hobart,Serbo-Croatian,F,0.6
+Australia,Hobart,German,F,0.6
+Australia,Melbourne,English,T,81.2
+Australia,Melbourne,Italian,F,2.2
+Australia,Melbourne,Greek,F,1.6
+Australia,Melbourne,"Canton Chinese",F,1.1
+Australia,Melbourne,Arabic,F,1.0
+Australia,Melbourne,Vietnamese,F,0.8
+Australia,Melbourne,Serbo-Croatian,F,0.6
+Australia,Melbourne,German,F,0.6
+Australia,Newcastle,English,T,81.2
+Australia,Newcastle,Italian,F,2.2
+Australia,Newcastle,Greek,F,1.6
+Australia,Newcastle,"Canton Chinese",F,1.1
+Australia,Newcastle,Arabic,F,1.0
+Australia,Newcastle,Vietnamese,F,0.8
+Australia,Newcastle,Serbo-Croatian,F,0.6
+Australia,Newcastle,German,F,0.6
+Australia,Perth,English,T,81.2
+Australia,Perth,Italian,F,2.2
+Australia,Perth,Greek,F,1.6
+Australia,Perth,"Canton Chinese",F,1.1
+Australia,Perth,Arabic,F,1.0
+Australia,Perth,Vietnamese,F,0.8
+Australia,Perth,German,F,0.6
+Australia,Perth,Serbo-Croatian,F,0.6
+Australia,Sydney,English,T,81.2
+Australia,Sydney,Italian,F,2.2
+Australia,Sydney,Greek,F,1.6
+Australia,Sydney,"Canton Chinese",F,1.1
+Australia,Sydney,Arabic,F,1.0
+Australia,Sydney,Vietnamese,F,0.8
+Australia,Sydney,Serbo-Croatian,F,0.6
+Australia,Sydney,German,F,0.6
+Australia,Townsville,English,T,81.2
+Australia,Townsville,Italian,F,2.2
+Australia,Townsville,Greek,F,1.6
+Australia,Townsville,"Canton Chinese",F,1.1
+Australia,Townsville,Arabic,F,1.0
+Australia,Townsville,Vietnamese,F,0.8
+Australia,Townsville,Serbo-Croatian,F,0.6
+Australia,Townsville,German,F,0.6
+Australia,Wollongong,English,T,81.2
+Australia,Wollongong,Italian,F,2.2
+Australia,Wollongong,Greek,F,1.6
+Australia,Wollongong,"Canton Chinese",F,1.1
+Australia,Wollongong,Arabic,F,1.0
+Australia,Wollongong,Vietnamese,F,0.8
+Australia,Wollongong,Serbo-Croatian,F,0.6
+Australia,Wollongong,German,F,0.6
+Austria,Graz,German,T,92.0
+Austria,Graz,Serbo-Croatian,F,2.2
+Austria,Graz,Turkish,F,1.5
+Austria,Graz,Hungarian,F,0.4
+Austria,Graz,Slovene,F,0.4
+Austria,Graz,Polish,F,0.2
+Austria,Graz,Czech,F,0.2
+Austria,Graz,Romanian,F,0.2
+Austria,Innsbruck,German,T,92.0
+Austria,Innsbruck,Serbo-Croatian,F,2.2
+Austria,Innsbruck,Turkish,F,1.5
+Austria,Innsbruck,Slovene,F,0.4
+Austria,Innsbruck,Hungarian,F,0.4
+Austria,Innsbruck,Romanian,F,0.2
+Austria,Innsbruck,Polish,F,0.2
+Austria,Innsbruck,Czech,F,0.2
+Austria,Klagenfurt,German,T,92.0
+Austria,Klagenfurt,Serbo-Croatian,F,2.2
+Austria,Klagenfurt,Turkish,F,1.5
+Austria,Klagenfurt,Slovene,F,0.4
+Austria,Klagenfurt,Hungarian,F,0.4
+Austria,Klagenfurt,Czech,F,0.2
+Austria,Klagenfurt,Romanian,F,0.2
+Austria,Klagenfurt,Polish,F,0.2
+Austria,Linz,German,T,92.0
+Austria,Linz,Serbo-Croatian,F,2.2
+Austria,Linz,Turkish,F,1.5
+Austria,Linz,Hungarian,F,0.4
+Austria,Linz,Slovene,F,0.4
+Austria,Linz,Romanian,F,0.2
+Austria,Linz,Polish,F,0.2
+Austria,Linz,Czech,F,0.2
+Austria,Salzburg,German,T,92.0
+Austria,Salzburg,Serbo-Croatian,F,2.2
+Austria,Salzburg,Turkish,F,1.5
+Austria,Salzburg,Hungarian,F,0.4
+Austria,Salzburg,Slovene,F,0.4
+Austria,Salzburg,Polish,F,0.2
+Austria,Salzburg,Czech,F,0.2
+Austria,Salzburg,Romanian,F,0.2
+Austria,Wien,German,T,92.0
+Austria,Wien,Serbo-Croatian,F,2.2
+Austria,Wien,Turkish,F,1.5
+Austria,Wien,Hungarian,F,0.4
+Austria,Wien,Slovene,F,0.4
+Austria,Wien,Romanian,F,0.2
+Austria,Wien,Czech,F,0.2
+Austria,Wien,Polish,F,0.2
+Azerbaijan,Bakı,Azerbaijani,T,89.0
+Azerbaijan,Bakı,Russian,F,3.0
+Azerbaijan,Bakı,Lezgian,F,2.3
+Azerbaijan,Bakı,Armenian,F,2.0
+Azerbaijan,Gəncə,Azerbaijani,T,89.0
+Azerbaijan,Gəncə,Russian,F,3.0
+Azerbaijan,Gəncə,Lezgian,F,2.3
+Azerbaijan,Gəncə,Armenian,F,2.0
+Azerbaijan,Mingəçevir,Azerbaijani,T,89.0
+Azerbaijan,Mingəçevir,Russian,F,3.0
+Azerbaijan,Mingəçevir,Lezgian,F,2.3
+Azerbaijan,Mingəçevir,Armenian,F,2.0
+Azerbaijan,Sumqayıt,Azerbaijani,T,89.0
+Azerbaijan,Sumqayıt,Russian,F,3.0
+Azerbaijan,Sumqayıt,Lezgian,F,2.3
+Azerbaijan,Sumqayıt,Armenian,F,2.0
+Bahamas,Nassau,"Creole English",F,89.7
+Bahamas,Nassau,"Creole French",F,10.3
+Bahrain,al-Manama,Arabic,T,67.7
+Bahrain,al-Manama,English,F,0.0
+Bangladesh,Barisal,Bengali,T,97.7
+Bangladesh,Barisal,Chakma,F,0.4
+Bangladesh,Barisal,Marma,F,0.2
+Bangladesh,Barisal,Garo,F,0.1
+Bangladesh,Barisal,Khasi,F,0.1
+Bangladesh,Barisal,Santhali,F,0.1
+Bangladesh,Barisal,Tripuri,F,0.1
+Bangladesh,Bogra,Bengali,T,97.7
+Bangladesh,Bogra,Chakma,F,0.4
+Bangladesh,Bogra,Marma,F,0.2
+Bangladesh,Bogra,Garo,F,0.1
+Bangladesh,Bogra,Tripuri,F,0.1
+Bangladesh,Bogra,Santhali,F,0.1
+Bangladesh,Bogra,Khasi,F,0.1
+Bangladesh,Brahmanbaria,Bengali,T,97.7
+Bangladesh,Brahmanbaria,Chakma,F,0.4
+Bangladesh,Brahmanbaria,Marma,F,0.2
+Bangladesh,Brahmanbaria,Tripuri,F,0.1
+Bangladesh,Brahmanbaria,Santhali,F,0.1
+Bangladesh,Brahmanbaria,Khasi,F,0.1
+Bangladesh,Brahmanbaria,Garo,F,0.1
+Bangladesh,Chittagong,Bengali,T,97.7
+Bangladesh,Chittagong,Chakma,F,0.4
+Bangladesh,Chittagong,Marma,F,0.2
+Bangladesh,Chittagong,Khasi,F,0.1
+Bangladesh,Chittagong,Tripuri,F,0.1
+Bangladesh,Chittagong,Santhali,F,0.1
+Bangladesh,Chittagong,Garo,F,0.1
+Bangladesh,Comilla,Bengali,T,97.7
+Bangladesh,Comilla,Chakma,F,0.4
+Bangladesh,Comilla,Marma,F,0.2
+Bangladesh,Comilla,Garo,F,0.1
+Bangladesh,Comilla,Khasi,F,0.1
+Bangladesh,Comilla,Santhali,F,0.1
+Bangladesh,Comilla,Tripuri,F,0.1
+Bangladesh,Dhaka,Bengali,T,97.7
+Bangladesh,Dhaka,Chakma,F,0.4
+Bangladesh,Dhaka,Marma,F,0.2
+Bangladesh,Dhaka,Santhali,F,0.1
+Bangladesh,Dhaka,Tripuri,F,0.1
+Bangladesh,Dhaka,Khasi,F,0.1
+Bangladesh,Dhaka,Garo,F,0.1
+Bangladesh,Dinajpur,Bengali,T,97.7
+Bangladesh,Dinajpur,Chakma,F,0.4
+Bangladesh,Dinajpur,Marma,F,0.2
+Bangladesh,Dinajpur,Garo,F,0.1
+Bangladesh,Dinajpur,Tripuri,F,0.1
+Bangladesh,Dinajpur,Santhali,F,0.1
+Bangladesh,Dinajpur,Khasi,F,0.1
+Bangladesh,Gazipur,Bengali,T,97.7
+Bangladesh,Gazipur,Chakma,F,0.4
+Bangladesh,Gazipur,Marma,F,0.2
+Bangladesh,Gazipur,Garo,F,0.1
+Bangladesh,Gazipur,Tripuri,F,0.1
+Bangladesh,Gazipur,Santhali,F,0.1
+Bangladesh,Gazipur,Khasi,F,0.1
+Bangladesh,Jamalpur,Bengali,T,97.7
+Bangladesh,Jamalpur,Chakma,F,0.4
+Bangladesh,Jamalpur,Marma,F,0.2
+Bangladesh,Jamalpur,Khasi,F,0.1
+Bangladesh,Jamalpur,Garo,F,0.1
+Bangladesh,Jamalpur,Santhali,F,0.1
+Bangladesh,Jamalpur,Tripuri,F,0.1
+Bangladesh,Jessore,Bengali,T,97.7
+Bangladesh,Jessore,Chakma,F,0.4
+Bangladesh,Jessore,Marma,F,0.2
+Bangladesh,Jessore,Santhali,F,0.1
+Bangladesh,Jessore,Tripuri,F,0.1
+Bangladesh,Jessore,Khasi,F,0.1
+Bangladesh,Jessore,Garo,F,0.1
+Bangladesh,Khulna,Bengali,T,97.7
+Bangladesh,Khulna,Chakma,F,0.4
+Bangladesh,Khulna,Marma,F,0.2
+Bangladesh,Khulna,Tripuri,F,0.1
+Bangladesh,Khulna,Santhali,F,0.1
+Bangladesh,Khulna,Khasi,F,0.1
+Bangladesh,Khulna,Garo,F,0.1
+Bangladesh,Mymensingh,Bengali,T,97.7
+Bangladesh,Mymensingh,Chakma,F,0.4
+Bangladesh,Mymensingh,Marma,F,0.2
+Bangladesh,Mymensingh,Garo,F,0.1
+Bangladesh,Mymensingh,Tripuri,F,0.1
+Bangladesh,Mymensingh,Santhali,F,0.1
+Bangladesh,Mymensingh,Khasi,F,0.1
+Bangladesh,Naogaon,Bengali,T,97.7
+Bangladesh,Naogaon,Chakma,F,0.4
+Bangladesh,Naogaon,Marma,F,0.2
+Bangladesh,Naogaon,Khasi,F,0.1
+Bangladesh,Naogaon,Garo,F,0.1
+Bangladesh,Naogaon,Santhali,F,0.1
+Bangladesh,Naogaon,Tripuri,F,0.1
+Bangladesh,Narayanganj,Bengali,T,97.7
+Bangladesh,Narayanganj,Chakma,F,0.4
+Bangladesh,Narayanganj,Marma,F,0.2
+Bangladesh,Narayanganj,Tripuri,F,0.1
+Bangladesh,Narayanganj,Santhali,F,0.1
+Bangladesh,Narayanganj,Khasi,F,0.1
+Bangladesh,Narayanganj,Garo,F,0.1
+Bangladesh,Narsinghdi,Bengali,T,97.7
+Bangladesh,Narsinghdi,Chakma,F,0.4
+Bangladesh,Narsinghdi,Marma,F,0.2
+Bangladesh,Narsinghdi,Garo,F,0.1
+Bangladesh,Narsinghdi,Khasi,F,0.1
+Bangladesh,Narsinghdi,Santhali,F,0.1
+Bangladesh,Narsinghdi,Tripuri,F,0.1
+Bangladesh,Nawabganj,Bengali,T,97.7
+Bangladesh,Nawabganj,Chakma,F,0.4
+Bangladesh,Nawabganj,Marma,F,0.2
+Bangladesh,Nawabganj,Tripuri,F,0.1
+Bangladesh,Nawabganj,Santhali,F,0.1
+Bangladesh,Nawabganj,Khasi,F,0.1
+Bangladesh,Nawabganj,Garo,F,0.1
+Bangladesh,Pabna,Bengali,T,97.7
+Bangladesh,Pabna,Chakma,F,0.4
+Bangladesh,Pabna,Marma,F,0.2
+Bangladesh,Pabna,Garo,F,0.1
+Bangladesh,Pabna,Tripuri,F,0.1
+Bangladesh,Pabna,Santhali,F,0.1
+Bangladesh,Pabna,Khasi,F,0.1
+Bangladesh,Rajshahi,Bengali,T,97.7
+Bangladesh,Rajshahi,Chakma,F,0.4
+Bangladesh,Rajshahi,Marma,F,0.2
+Bangladesh,Rajshahi,Santhali,F,0.1
+Bangladesh,Rajshahi,Khasi,F,0.1
+Bangladesh,Rajshahi,Garo,F,0.1
+Bangladesh,Rajshahi,Tripuri,F,0.1
+Bangladesh,Rangpur,Bengali,T,97.7
+Bangladesh,Rangpur,Chakma,F,0.4
+Bangladesh,Rangpur,Marma,F,0.2
+Bangladesh,Rangpur,Tripuri,F,0.1
+Bangladesh,Rangpur,Garo,F,0.1
+Bangladesh,Rangpur,Khasi,F,0.1
+Bangladesh,Rangpur,Santhali,F,0.1
+Bangladesh,Saidpur,Bengali,T,97.7
+Bangladesh,Saidpur,Chakma,F,0.4
+Bangladesh,Saidpur,Marma,F,0.2
+Bangladesh,Saidpur,Tripuri,F,0.1
+Bangladesh,Saidpur,Garo,F,0.1
+Bangladesh,Saidpur,Khasi,F,0.1
+Bangladesh,Saidpur,Santhali,F,0.1
+Bangladesh,Sirajganj,Bengali,T,97.7
+Bangladesh,Sirajganj,Chakma,F,0.4
+Bangladesh,Sirajganj,Marma,F,0.2
+Bangladesh,Sirajganj,Garo,F,0.1
+Bangladesh,Sirajganj,Khasi,F,0.1
+Bangladesh,Sirajganj,Santhali,F,0.1
+Bangladesh,Sirajganj,Tripuri,F,0.1
+Bangladesh,Sylhet,Bengali,T,97.7
+Bangladesh,Sylhet,Chakma,F,0.4
+Bangladesh,Sylhet,Marma,F,0.2
+Bangladesh,Sylhet,Garo,F,0.1
+Bangladesh,Sylhet,Khasi,F,0.1
+Bangladesh,Sylhet,Santhali,F,0.1
+Bangladesh,Sylhet,Tripuri,F,0.1
+Bangladesh,Tangail,Bengali,T,97.7
+Bangladesh,Tangail,Chakma,F,0.4
+Bangladesh,Tangail,Marma,F,0.2
+Bangladesh,Tangail,Santhali,F,0.1
+Bangladesh,Tangail,Tripuri,F,0.1
+Bangladesh,Tangail,Khasi,F,0.1
+Bangladesh,Tangail,Garo,F,0.1
+Bangladesh,Tungi,Bengali,T,97.7
+Bangladesh,Tungi,Chakma,F,0.4
+Bangladesh,Tungi,Marma,F,0.2
+Bangladesh,Tungi,Khasi,F,0.1
+Bangladesh,Tungi,Santhali,F,0.1
+Bangladesh,Tungi,Garo,F,0.1
+Bangladesh,Tungi,Tripuri,F,0.1
+Barbados,Bridgetown,Bajan,F,95.1
+Barbados,Bridgetown,English,T,0.0
+Belarus,Baranovitši,Belorussian,T,65.6
+Belarus,Baranovitši,Russian,T,32.0
+Belarus,Baranovitši,Ukrainian,F,1.3
+Belarus,Baranovitši,Polish,F,0.6
+Belarus,Bobruisk,Belorussian,T,65.6
+Belarus,Bobruisk,Russian,T,32.0
+Belarus,Bobruisk,Ukrainian,F,1.3
+Belarus,Bobruisk,Polish,F,0.6
+Belarus,Borisov,Belorussian,T,65.6
+Belarus,Borisov,Russian,T,32.0
+Belarus,Borisov,Ukrainian,F,1.3
+Belarus,Borisov,Polish,F,0.6
+Belarus,Brest,Belorussian,T,65.6
+Belarus,Brest,Russian,T,32.0
+Belarus,Brest,Ukrainian,F,1.3
+Belarus,Brest,Polish,F,0.6
+Belarus,Gomel,Belorussian,T,65.6
+Belarus,Gomel,Russian,T,32.0
+Belarus,Gomel,Ukrainian,F,1.3
+Belarus,Gomel,Polish,F,0.6
+Belarus,Grodno,Belorussian,T,65.6
+Belarus,Grodno,Russian,T,32.0
+Belarus,Grodno,Ukrainian,F,1.3
+Belarus,Grodno,Polish,F,0.6
+Belarus,Lida,Belorussian,T,65.6
+Belarus,Lida,Russian,T,32.0
+Belarus,Lida,Ukrainian,F,1.3
+Belarus,Lida,Polish,F,0.6
+Belarus,Minsk,Belorussian,T,65.6
+Belarus,Minsk,Russian,T,32.0
+Belarus,Minsk,Ukrainian,F,1.3
+Belarus,Minsk,Polish,F,0.6
+Belarus,Mogiljov,Belorussian,T,65.6
+Belarus,Mogiljov,Russian,T,32.0
+Belarus,Mogiljov,Ukrainian,F,1.3
+Belarus,Mogiljov,Polish,F,0.6
+Belarus,Molodetšno,Belorussian,T,65.6
+Belarus,Molodetšno,Russian,T,32.0
+Belarus,Molodetšno,Ukrainian,F,1.3
+Belarus,Molodetšno,Polish,F,0.6
+Belarus,Mozyr,Belorussian,T,65.6
+Belarus,Mozyr,Russian,T,32.0
+Belarus,Mozyr,Ukrainian,F,1.3
+Belarus,Mozyr,Polish,F,0.6
+Belarus,Novopolotsk,Belorussian,T,65.6
+Belarus,Novopolotsk,Russian,T,32.0
+Belarus,Novopolotsk,Ukrainian,F,1.3
+Belarus,Novopolotsk,Polish,F,0.6
+Belarus,Orša,Belorussian,T,65.6
+Belarus,Orša,Russian,T,32.0
+Belarus,Orša,Ukrainian,F,1.3
+Belarus,Orša,Polish,F,0.6
+Belarus,Pinsk,Belorussian,T,65.6
+Belarus,Pinsk,Russian,T,32.0
+Belarus,Pinsk,Ukrainian,F,1.3
+Belarus,Pinsk,Polish,F,0.6
+Belarus,Soligorsk,Belorussian,T,65.6
+Belarus,Soligorsk,Russian,T,32.0
+Belarus,Soligorsk,Ukrainian,F,1.3
+Belarus,Soligorsk,Polish,F,0.6
+Belarus,Vitebsk,Belorussian,T,65.6
+Belarus,Vitebsk,Russian,T,32.0
+Belarus,Vitebsk,Ukrainian,F,1.3
+Belarus,Vitebsk,Polish,F,0.6
+Belgium,Antwerpen,Dutch,T,59.2
+Belgium,Antwerpen,French,T,32.6
+Belgium,Antwerpen,Italian,F,2.4
+Belgium,Antwerpen,Arabic,F,1.6
+Belgium,Antwerpen,German,T,1.0
+Belgium,Antwerpen,Turkish,F,0.9
+Belgium,Brugge,Dutch,T,59.2
+Belgium,Brugge,French,T,32.6
+Belgium,Brugge,Italian,F,2.4
+Belgium,Brugge,Arabic,F,1.6
+Belgium,Brugge,German,T,1.0
+Belgium,Brugge,Turkish,F,0.9
+Belgium,"Bruxelles [Brussel]",Dutch,T,59.2
+Belgium,"Bruxelles [Brussel]",French,T,32.6
+Belgium,"Bruxelles [Brussel]",Italian,F,2.4
+Belgium,"Bruxelles [Brussel]",Arabic,F,1.6
+Belgium,"Bruxelles [Brussel]",German,T,1.0
+Belgium,"Bruxelles [Brussel]",Turkish,F,0.9
+Belgium,Charleroi,Dutch,T,59.2
+Belgium,Charleroi,French,T,32.6
+Belgium,Charleroi,Italian,F,2.4
+Belgium,Charleroi,Arabic,F,1.6
+Belgium,Charleroi,German,T,1.0
+Belgium,Charleroi,Turkish,F,0.9
+Belgium,Gent,Dutch,T,59.2
+Belgium,Gent,French,T,32.6
+Belgium,Gent,Italian,F,2.4
+Belgium,Gent,Arabic,F,1.6
+Belgium,Gent,German,T,1.0
+Belgium,Gent,Turkish,F,0.9
+Belgium,Liège,Dutch,T,59.2
+Belgium,Liège,French,T,32.6
+Belgium,Liège,Italian,F,2.4
+Belgium,Liège,Arabic,F,1.6
+Belgium,Liège,German,T,1.0
+Belgium,Liège,Turkish,F,0.9
+Belgium,Mons,Dutch,T,59.2
+Belgium,Mons,French,T,32.6
+Belgium,Mons,Italian,F,2.4
+Belgium,Mons,Arabic,F,1.6
+Belgium,Mons,German,T,1.0
+Belgium,Mons,Turkish,F,0.9
+Belgium,Namur,Dutch,T,59.2
+Belgium,Namur,French,T,32.6
+Belgium,Namur,Italian,F,2.4
+Belgium,Namur,Arabic,F,1.6
+Belgium,Namur,German,T,1.0
+Belgium,Namur,Turkish,F,0.9
+Belgium,Schaerbeek,Dutch,T,59.2
+Belgium,Schaerbeek,French,T,32.6
+Belgium,Schaerbeek,Italian,F,2.4
+Belgium,Schaerbeek,Arabic,F,1.6
+Belgium,Schaerbeek,German,T,1.0
+Belgium,Schaerbeek,Turkish,F,0.9
+Belize,"Belize City",English,T,50.8
+Belize,"Belize City",Spanish,F,31.6
+Belize,"Belize City","Maya Languages",F,9.6
+Belize,"Belize City",Garifuna,F,6.8
+Belize,Belmopan,English,T,50.8
+Belize,Belmopan,Spanish,F,31.6
+Belize,Belmopan,"Maya Languages",F,9.6
+Belize,Belmopan,Garifuna,F,6.8
+Benin,Cotonou,Fon,F,39.8
+Benin,Cotonou,Joruba,F,12.2
+Benin,Cotonou,Adja,F,11.1
+Benin,Cotonou,Aizo,F,8.7
+Benin,Cotonou,Bariba,F,8.7
+Benin,Cotonou,Somba,F,6.7
+Benin,Cotonou,Ful,F,5.6
+Benin,Djougou,Fon,F,39.8
+Benin,Djougou,Joruba,F,12.2
+Benin,Djougou,Adja,F,11.1
+Benin,Djougou,Aizo,F,8.7
+Benin,Djougou,Bariba,F,8.7
+Benin,Djougou,Somba,F,6.7
+Benin,Djougou,Ful,F,5.6
+Benin,Parakou,Fon,F,39.8
+Benin,Parakou,Joruba,F,12.2
+Benin,Parakou,Adja,F,11.1
+Benin,Parakou,Bariba,F,8.7
+Benin,Parakou,Aizo,F,8.7
+Benin,Parakou,Somba,F,6.7
+Benin,Parakou,Ful,F,5.6
+Benin,Porto-Novo,Fon,F,39.8
+Benin,Porto-Novo,Joruba,F,12.2
+Benin,Porto-Novo,Adja,F,11.1
+Benin,Porto-Novo,Aizo,F,8.7
+Benin,Porto-Novo,Bariba,F,8.7
+Benin,Porto-Novo,Somba,F,6.7
+Benin,Porto-Novo,Ful,F,5.6
+Bermuda,Hamilton,English,T,100.0
+Bermuda,"Saint George",English,T,100.0
+Bhutan,Thimphu,Dzongkha,T,50.0
+Bhutan,Thimphu,Nepali,F,34.8
+Bhutan,Thimphu,Asami,F,15.2
+Bolivia,Cochabamba,Spanish,T,87.7
+Bolivia,Cochabamba,Ketšua,T,8.1
+Bolivia,Cochabamba,Aimará,T,3.2
+Bolivia,Cochabamba,Guaraní,F,0.1
+Bolivia,"El Alto",Spanish,T,87.7
+Bolivia,"El Alto",Ketšua,T,8.1
+Bolivia,"El Alto",Aimará,T,3.2
+Bolivia,"El Alto",Guaraní,F,0.1
+Bolivia,"La Paz",Spanish,T,87.7
+Bolivia,"La Paz",Ketšua,T,8.1
+Bolivia,"La Paz",Aimará,T,3.2
+Bolivia,"La Paz",Guaraní,F,0.1
+Bolivia,Oruro,Spanish,T,87.7
+Bolivia,Oruro,Ketšua,T,8.1
+Bolivia,Oruro,Aimará,T,3.2
+Bolivia,Oruro,Guaraní,F,0.1
+Bolivia,Potosí,Spanish,T,87.7
+Bolivia,Potosí,Ketšua,T,8.1
+Bolivia,Potosí,Aimará,T,3.2
+Bolivia,Potosí,Guaraní,F,0.1
+Bolivia,"Santa Cruz de la Sierra",Spanish,T,87.7
+Bolivia,"Santa Cruz de la Sierra",Ketšua,T,8.1
+Bolivia,"Santa Cruz de la Sierra",Aimará,T,3.2
+Bolivia,"Santa Cruz de la Sierra",Guaraní,F,0.1
+Bolivia,Sucre,Spanish,T,87.7
+Bolivia,Sucre,Ketšua,T,8.1
+Bolivia,Sucre,Aimará,T,3.2
+Bolivia,Sucre,Guaraní,F,0.1
+Bolivia,Tarija,Spanish,T,87.7
+Bolivia,Tarija,Ketšua,T,8.1
+Bolivia,Tarija,Aimará,T,3.2
+Bolivia,Tarija,Guaraní,F,0.1
+"Bosnia and Herzegovina","Banja Luka",Serbo-Croatian,T,99.2
+"Bosnia and Herzegovina",Sarajevo,Serbo-Croatian,T,99.2
+"Bosnia and Herzegovina",Zenica,Serbo-Croatian,T,99.2
+Botswana,Francistown,Tswana,F,75.5
+Botswana,Francistown,Shona,F,12.3
+Botswana,Francistown,San,F,3.5
+Botswana,Francistown,Khoekhoe,F,2.5
+Botswana,Francistown,Ndebele,F,1.3
+Botswana,Gaborone,Tswana,F,75.5
+Botswana,Gaborone,Shona,F,12.3
+Botswana,Gaborone,San,F,3.5
+Botswana,Gaborone,Khoekhoe,F,2.5
+Botswana,Gaborone,Ndebele,F,1.3
+"Bouvet Island",NULL,NULL,NULL,NULL
+Brazil,Abaetetuba,Portuguese,T,97.5
+Brazil,Abaetetuba,German,F,0.5
+Brazil,Abaetetuba,Japanese,F,0.4
+Brazil,Abaetetuba,Italian,F,0.4
+Brazil,Abaetetuba,"Indian Languages",F,0.2
+Brazil,"Águas Lindas de Goiás",Portuguese,T,97.5
+Brazil,"Águas Lindas de Goiás",German,F,0.5
+Brazil,"Águas Lindas de Goiás",Italian,F,0.4
+Brazil,"Águas Lindas de Goiás",Japanese,F,0.4
+Brazil,"Águas Lindas de Goiás","Indian Languages",F,0.2
+Brazil,Alagoinhas,Portuguese,T,97.5
+Brazil,Alagoinhas,German,F,0.5
+Brazil,Alagoinhas,Italian,F,0.4
+Brazil,Alagoinhas,Japanese,F,0.4
+Brazil,Alagoinhas,"Indian Languages",F,0.2
+Brazil,Alvorada,Portuguese,T,97.5
+Brazil,Alvorada,German,F,0.5
+Brazil,Alvorada,Japanese,F,0.4
+Brazil,Alvorada,Italian,F,0.4
+Brazil,Alvorada,"Indian Languages",F,0.2
+Brazil,Americana,Portuguese,T,97.5
+Brazil,Americana,German,F,0.5
+Brazil,Americana,Italian,F,0.4
+Brazil,Americana,Japanese,F,0.4
+Brazil,Americana,"Indian Languages",F,0.2
+Brazil,Ananindeua,Portuguese,T,97.5
+Brazil,Ananindeua,German,F,0.5
+Brazil,Ananindeua,Japanese,F,0.4
+Brazil,Ananindeua,Italian,F,0.4
+Brazil,Ananindeua,"Indian Languages",F,0.2
+Brazil,Anápolis,Portuguese,T,97.5
+Brazil,Anápolis,German,F,0.5
+Brazil,Anápolis,Japanese,F,0.4
+Brazil,Anápolis,Italian,F,0.4
+Brazil,Anápolis,"Indian Languages",F,0.2
+Brazil,"Angra dos Reis",Portuguese,T,97.5
+Brazil,"Angra dos Reis",German,F,0.5
+Brazil,"Angra dos Reis",Italian,F,0.4
+Brazil,"Angra dos Reis",Japanese,F,0.4
+Brazil,"Angra dos Reis","Indian Languages",F,0.2
+Brazil,"Aparecida de Goiânia",Portuguese,T,97.5
+Brazil,"Aparecida de Goiânia",German,F,0.5
+Brazil,"Aparecida de Goiânia",Japanese,F,0.4
+Brazil,"Aparecida de Goiânia",Italian,F,0.4
+Brazil,"Aparecida de Goiânia","Indian Languages",F,0.2
+Brazil,Apucarana,Portuguese,T,97.5
+Brazil,Apucarana,German,F,0.5
+Brazil,Apucarana,Italian,F,0.4
+Brazil,Apucarana,Japanese,F,0.4
+Brazil,Apucarana,"Indian Languages",F,0.2
+Brazil,Aracaju,Portuguese,T,97.5
+Brazil,Aracaju,German,F,0.5
+Brazil,Aracaju,Japanese,F,0.4
+Brazil,Aracaju,Italian,F,0.4
+Brazil,Aracaju,"Indian Languages",F,0.2
+Brazil,Araçatuba,Portuguese,T,97.5
+Brazil,Araçatuba,German,F,0.5
+Brazil,Araçatuba,Italian,F,0.4
+Brazil,Araçatuba,Japanese,F,0.4
+Brazil,Araçatuba,"Indian Languages",F,0.2
+Brazil,Araguaína,Portuguese,T,97.5
+Brazil,Araguaína,German,F,0.5
+Brazil,Araguaína,Italian,F,0.4
+Brazil,Araguaína,Japanese,F,0.4
+Brazil,Araguaína,"Indian Languages",F,0.2
+Brazil,Araguari,Portuguese,T,97.5
+Brazil,Araguari,German,F,0.5
+Brazil,Araguari,Italian,F,0.4
+Brazil,Araguari,Japanese,F,0.4
+Brazil,Araguari,"Indian Languages",F,0.2
+Brazil,Arapiraca,Portuguese,T,97.5
+Brazil,Arapiraca,German,F,0.5
+Brazil,Arapiraca,Italian,F,0.4
+Brazil,Arapiraca,Japanese,F,0.4
+Brazil,Arapiraca,"Indian Languages",F,0.2
+Brazil,Araraquara,Portuguese,T,97.5
+Brazil,Araraquara,German,F,0.5
+Brazil,Araraquara,Japanese,F,0.4
+Brazil,Araraquara,Italian,F,0.4
+Brazil,Araraquara,"Indian Languages",F,0.2
+Brazil,Araras,Portuguese,T,97.5
+Brazil,Araras,German,F,0.5
+Brazil,Araras,Italian,F,0.4
+Brazil,Araras,Japanese,F,0.4
+Brazil,Araras,"Indian Languages",F,0.2
+Brazil,Atibaia,Portuguese,T,97.5
+Brazil,Atibaia,German,F,0.5
+Brazil,Atibaia,Italian,F,0.4
+Brazil,Atibaia,Japanese,F,0.4
+Brazil,Atibaia,"Indian Languages",F,0.2
+Brazil,Bacabal,Portuguese,T,97.5
+Brazil,Bacabal,German,F,0.5
+Brazil,Bacabal,Italian,F,0.4
+Brazil,Bacabal,Japanese,F,0.4
+Brazil,Bacabal,"Indian Languages",F,0.2
+Brazil,Bagé,Portuguese,T,97.5
+Brazil,Bagé,German,F,0.5
+Brazil,Bagé,Italian,F,0.4
+Brazil,Bagé,Japanese,F,0.4
+Brazil,Bagé,"Indian Languages",F,0.2
+Brazil,Barbacena,Portuguese,T,97.5
+Brazil,Barbacena,German,F,0.5
+Brazil,Barbacena,Italian,F,0.4
+Brazil,Barbacena,Japanese,F,0.4
+Brazil,Barbacena,"Indian Languages",F,0.2
+Brazil,"Barra do Piraí",Portuguese,T,97.5
+Brazil,"Barra do Piraí",German,F,0.5
+Brazil,"Barra do Piraí",Italian,F,0.4
+Brazil,"Barra do Piraí",Japanese,F,0.4
+Brazil,"Barra do Piraí","Indian Languages",F,0.2
+Brazil,"Barra Mansa",Portuguese,T,97.5
+Brazil,"Barra Mansa",German,F,0.5
+Brazil,"Barra Mansa",Japanese,F,0.4
+Brazil,"Barra Mansa",Italian,F,0.4
+Brazil,"Barra Mansa","Indian Languages",F,0.2
+Brazil,Barreiras,Portuguese,T,97.5
+Brazil,Barreiras,German,F,0.5
+Brazil,Barreiras,Italian,F,0.4
+Brazil,Barreiras,Japanese,F,0.4
+Brazil,Barreiras,"Indian Languages",F,0.2
+Brazil,Barretos,Portuguese,T,97.5
+Brazil,Barretos,German,F,0.5
+Brazil,Barretos,Italian,F,0.4
+Brazil,Barretos,Japanese,F,0.4
+Brazil,Barretos,"Indian Languages",F,0.2
+Brazil,Barueri,Portuguese,T,97.5
+Brazil,Barueri,German,F,0.5
+Brazil,Barueri,Italian,F,0.4
+Brazil,Barueri,Japanese,F,0.4
+Brazil,Barueri,"Indian Languages",F,0.2
+Brazil,Bauru,Portuguese,T,97.5
+Brazil,Bauru,German,F,0.5
+Brazil,Bauru,Japanese,F,0.4
+Brazil,Bauru,Italian,F,0.4
+Brazil,Bauru,"Indian Languages",F,0.2
+Brazil,Belém,Portuguese,T,97.5
+Brazil,Belém,German,F,0.5
+Brazil,Belém,Italian,F,0.4
+Brazil,Belém,Japanese,F,0.4
+Brazil,Belém,"Indian Languages",F,0.2
+Brazil,"Belford Roxo",Portuguese,T,97.5
+Brazil,"Belford Roxo",German,F,0.5
+Brazil,"Belford Roxo",Italian,F,0.4
+Brazil,"Belford Roxo",Japanese,F,0.4
+Brazil,"Belford Roxo","Indian Languages",F,0.2

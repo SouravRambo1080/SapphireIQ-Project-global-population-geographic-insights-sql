@@ -1,0 +1,240 @@
+Code,Country_Name,Capital_City
+AFG,Afghanistan,Kabul
+ALB,Albania,Tirana
+DZA,Algeria,Alger
+ASM,"American Samoa",Fagatogo
+AND,Andorra,"Andorra la Vella"
+AGO,Angola,Luanda
+AIA,Anguilla,"The Valley"
+ATA,Antarctica,NULL
+ATG,"Antigua and Barbuda","Saint John´s"
+ARG,Argentina,"Buenos Aires"
+ARM,Armenia,Yerevan
+ABW,Aruba,Oranjestad
+AUS,Australia,Canberra
+AUT,Austria,Wien
+AZE,Azerbaijan,Bakı
+BHS,Bahamas,Nassau
+BHR,Bahrain,al-Manama
+BGD,Bangladesh,Dhaka
+BRB,Barbados,Bridgetown
+BLR,Belarus,Minsk
+BEL,Belgium,"Bruxelles [Brussel]"
+BLZ,Belize,Belmopan
+BEN,Benin,Porto-Novo
+BMU,Bermuda,Hamilton
+BTN,Bhutan,Thimphu
+BOL,Bolivia,"La Paz"
+BIH,"Bosnia and Herzegovina",Sarajevo
+BWA,Botswana,Gaborone
+BVT,"Bouvet Island",NULL
+BRA,Brazil,Brasília
+IOT,"British Indian Ocean Territory",NULL
+BRN,Brunei,"Bandar Seri Begawan"
+BGR,Bulgaria,Sofija
+BFA,"Burkina Faso",Ouagadougou
+BDI,Burundi,Bujumbura
+KHM,Cambodia,"Phnom Penh"
+CMR,Cameroon,Yaoundé
+CAN,Canada,Ottawa
+CPV,"Cape Verde",Praia
+CYM,"Cayman Islands","George Town"
+CAF,"Central African Republic",Bangui
+TCD,Chad,N´Djaména
+CHL,Chile,"Santiago de Chile"
+CHN,China,Peking
+CXR,"Christmas Island","Flying Fish Cove"
+CCK,"Cocos (Keeling) Islands","West Island"
+COL,Colombia,"Santafé de Bogotá"
+COM,Comoros,Moroni
+COG,Congo,Brazzaville
+COD,"Congo, The Democratic Republic of the",Kinshasa
+COK,"Cook Islands",Avarua
+CRI,"Costa Rica","San José"
+CIV,"Côte d’Ivoire",Yamoussoukro
+HRV,Croatia,Zagreb
+CUB,Cuba,"La Habana"
+CYP,Cyprus,Nicosia
+CZE,"Czech Republic",Praha
+DNK,Denmark,København
+DJI,Djibouti,Djibouti
+DMA,Dominica,Roseau
+DOM,"Dominican Republic","Santo Domingo de Guzmán"
+TMP,"East Timor",Dili
+ECU,Ecuador,Quito
+EGY,Egypt,Cairo
+SLV,"El Salvador","San Salvador"
+GNQ,"Equatorial Guinea",Malabo
+ERI,Eritrea,Asmara
+EST,Estonia,Tallinn
+ETH,Ethiopia,"Addis Abeba"
+FLK,"Falkland Islands",Stanley
+FRO,"Faroe Islands",Tórshavn
+FJI,"Fiji Islands",Suva
+FIN,Finland,"Helsinki [Helsingfors]"
+FRA,France,Paris
+GUF,"French Guiana",Cayenne
+PYF,"French Polynesia",Papeete
+ATF,"French Southern territories",NULL
+GAB,Gabon,Libreville
+GMB,Gambia,Banjul
+GEO,Georgia,Tbilisi
+DEU,Germany,Berlin
+GHA,Ghana,Accra
+GIB,Gibraltar,Gibraltar
+GRC,Greece,Athenai
+GRL,Greenland,Nuuk
+GRD,Grenada,"Saint George´s"
+GLP,Guadeloupe,Basse-Terre
+GUM,Guam,Agaña
+GTM,Guatemala,"Ciudad de Guatemala"
+GIN,Guinea,Conakry
+GNB,Guinea-Bissau,Bissau
+GUY,Guyana,Georgetown
+HTI,Haiti,Port-au-Prince
+HMD,"Heard Island and McDonald Islands",NULL
+VAT,"Holy See (Vatican City State)","Città del Vaticano"
+HND,Honduras,Tegucigalpa
+HKG,"Hong Kong",Victoria
+HUN,Hungary,Budapest
+ISL,Iceland,Reykjavík
+IND,India,"New Delhi"
+IDN,Indonesia,Jakarta
+IRN,Iran,Teheran
+IRQ,Iraq,Baghdad
+IRL,Ireland,Dublin
+ISR,Israel,Jerusalem
+ITA,Italy,Roma
+JAM,Jamaica,Kingston
+JPN,Japan,Tokyo
+JOR,Jordan,Amman
+KAZ,Kazakstan,Astana
+KEN,Kenya,Nairobi
+KIR,Kiribati,Bairiki
+KWT,Kuwait,Kuwait
+KGZ,Kyrgyzstan,Bishkek
+LAO,Laos,Vientiane
+LVA,Latvia,Riga
+LBN,Lebanon,Beirut
+LSO,Lesotho,Maseru
+LBR,Liberia,Monrovia
+LBY,"Libyan Arab Jamahiriya",Tripoli
+LIE,Liechtenstein,Vaduz
+LTU,Lithuania,Vilnius
+LUX,Luxembourg,"Luxembourg [Luxemburg/Lëtzebuerg]"
+MAC,Macao,Macao
+MKD,Macedonia,Skopje
+MDG,Madagascar,Antananarivo
+MWI,Malawi,Lilongwe
+MYS,Malaysia,"Kuala Lumpur"
+MDV,Maldives,Male
+MLI,Mali,Bamako
+MLT,Malta,Valletta
+MHL,"Marshall Islands",Dalap-Uliga-Darrit
+MTQ,Martinique,Fort-de-France
+MRT,Mauritania,Nouakchott
+MUS,Mauritius,Port-Louis
+MYT,Mayotte,Mamoutzou
+MEX,Mexico,"Ciudad de México"
+FSM,"Micronesia, Federated States of",Palikir
+MDA,Moldova,Chisinau
+MCO,Monaco,Monaco-Ville
+MNG,Mongolia,"Ulan Bator"
+MSR,Montserrat,Plymouth
+MAR,Morocco,Rabat
+MOZ,Mozambique,Maputo
+MMR,Myanmar,"Rangoon (Yangon)"
+NAM,Namibia,Windhoek
+NRU,Nauru,Yaren
+NPL,Nepal,Kathmandu
+NLD,Netherlands,Amsterdam
+ANT,"Netherlands Antilles",Willemstad
+NCL,"New Caledonia",Nouméa
+NZL,"New Zealand",Wellington
+NIC,Nicaragua,Managua
+NER,Niger,Niamey
+NGA,Nigeria,Abuja
+NIU,Niue,Alofi
+NFK,"Norfolk Island",Kingston
+PRK,"North Korea",Pyongyang
+MNP,"Northern Mariana Islands",Garapan
+NOR,Norway,Oslo
+OMN,Oman,Masqat
+PAK,Pakistan,Islamabad
+PLW,Palau,Koror
+PSE,Palestine,Gaza
+PAN,Panama,"Ciudad de Panamá"
+PNG,"Papua New Guinea","Port Moresby"
+PRY,Paraguay,Asunción
+PER,Peru,Lima
+PHL,Philippines,Manila
+PCN,Pitcairn,Adamstown
+POL,Poland,Warszawa
+PRT,Portugal,Lisboa
+PRI,"Puerto Rico","San Juan"
+QAT,Qatar,Doha
+REU,Réunion,Saint-Denis
+ROM,Romania,Bucuresti
+RUS,"Russian Federation",Moscow
+RWA,Rwanda,Kigali
+SHN,"Saint Helena",Jamestown
+KNA,"Saint Kitts and Nevis",Basseterre
+LCA,"Saint Lucia",Castries
+SPM,"Saint Pierre and Miquelon",Saint-Pierre
+VCT,"Saint Vincent and the Grenadines",Kingstown
+WSM,Samoa,Apia
+SMR,"San Marino","San Marino"
+STP,"Sao Tome and Principe","São Tomé"
+SAU,"Saudi Arabia",Riyadh
+SEN,Senegal,Dakar
+SYC,Seychelles,Victoria
+SLE,"Sierra Leone",Freetown
+SGP,Singapore,Singapore
+SVK,Slovakia,Bratislava
+SVN,Slovenia,Ljubljana
+SLB,"Solomon Islands",Honiara
+SOM,Somalia,Mogadishu
+ZAF,"South Africa",Pretoria
+SGS,"South Georgia and the South Sandwich Islands",NULL
+KOR,"South Korea",Seoul
+ESP,Spain,Madrid
+LKA,"Sri Lanka",Colombo
+SDN,Sudan,Khartum
+SUR,Suriname,Paramaribo
+SJM,"Svalbard and Jan Mayen",Longyearbyen
+SWZ,Swaziland,Mbabane
+SWE,Sweden,Stockholm
+CHE,Switzerland,Bern
+SYR,Syria,Damascus
+TWN,Taiwan,Taipei
+TJK,Tajikistan,Dushanbe
+TZA,Tanzania,Dodoma
+THA,Thailand,Bangkok
+TGO,Togo,Lomé
+TKL,Tokelau,Fakaofo
+TON,Tonga,Nuku´alofa
+TTO,"Trinidad and Tobago",Port-of-Spain
+TUN,Tunisia,Tunis
+TUR,Turkey,Ankara
+TKM,Turkmenistan,Ashgabat
+TCA,"Turks and Caicos Islands","Cockburn Town"
+TUV,Tuvalu,Funafuti
+UGA,Uganda,Kampala
+UKR,Ukraine,Kyiv
+ARE,"United Arab Emirates","Abu Dhabi"
+GBR,"United Kingdom",London
+USA,"United States",Washington
+UMI,"United States Minor Outlying Islands",NULL
+URY,Uruguay,Montevideo
+UZB,Uzbekistan,Toskent
+VUT,Vanuatu,Port-Vila
+VEN,Venezuela,Caracas
+VNM,Vietnam,Hanoi
+VGB,"Virgin Islands, British","Road Town"
+VIR,"Virgin Islands, U.S.","Charlotte Amalie"
+WLF,"Wallis and Futuna",Mata-Utu
+ESH,"Western Sahara",El-Aaiún
+YEM,Yemen,Sanaa
+YUG,Yugoslavia,Beograd
+ZMB,Zambia,Lusaka
+ZWE,Zimbabwe,Harare
